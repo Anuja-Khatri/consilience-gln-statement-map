@@ -1,0 +1,651 @@
+used_in,line,name,resolves_to,mathlib_declaration_kind,relation_to_mathlib
+AbelianMotives.Base,28909,Flow,GaussianFoundations.Flow,structure,"ambiguous with Mathlib's, settled by type"
+AbelianMotives.ClassicalResults₂.NeronOggShafarevich₂.GoodReductionAt,29820,IsBaseChange,MainClauses.AbelianCuspForms.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+AbelianMotives.ClassicalResults₂.WeightOneSystems.Exist,29373,Rep,MainClauses.AbelianCuspForms.Rep,structure,"ambiguous with Mathlib's, settled by type"
+AbelianMotives.ClassicalResults₂.WeightOneSystems.FontaineMazurWeightsZeroOne,29367,Rep,MainClauses.AbelianCuspForms.Rep,structure,"ambiguous with Mathlib's, settled by type"
+AbelianMotives.ClassicalResults₂.WeightOneSystems.ForParts,29317,Rep,MainClauses.AbelianCuspForms.Rep,structure,"ambiguous with Mathlib's, settled by type"
+AutomorphicRepComparison.IsFiniteVectorModuleOf,8978,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+AutomorphicRepresentation.Automorphic,8833,Rep,AutomorphicRepresentation.Rep,structure,hides Mathlib's
+AutomorphicRepresentation.Automorphic,8833,Rep,AutomorphicRepresentation.Rep,structure,hides Mathlib's
+AutomorphicRepresentation.Fam.Cuspidal,9161,Rep,AutomorphicRepresentation.Rep,structure,hides Mathlib's
+AutomorphicRepresentation.Fam.IsIsobaricSum,8821,Rep,AutomorphicRepresentation.Rep,structure,hides Mathlib's
+AutomorphicRepresentation.Fam.Sum,8817,Rep,AutomorphicRepresentation.Rep,structure,hides Mathlib's
+AutomorphicRepresentation.Formal,8830,Rep,AutomorphicRepresentation.Rep,structure,hides Mathlib's
+AutomorphicRepresentation.InInd,8689,Rep,AutomorphicRepresentation.Rep,structure,hides Mathlib's
+AutomorphicRepresentation.Match,8826,Rep,AutomorphicRepresentation.Rep,structure,hides Mathlib's
+AutomorphicRepresentation.Rep.Admissible,9223,Rep,AutomorphicRepresentation.Rep,structure,hides Mathlib's
+AutomorphicRepresentation.Rep.HasSatakeFamily,9157,Rep,AutomorphicRepresentation.Rep,structure,hides Mathlib's
+AutomorphicRepresentation.Rep.IsUnitaryCuspidalWithSatake,9159,Rep,AutomorphicRepresentation.Rep,structure,hides Mathlib's
+AutomorphicRepresentation.Rep.Quotient,8823,Rep,AutomorphicRepresentation.Rep,structure,hides Mathlib's
+AutomorphicRepresentation.Rep.Quotient,8823,Rep,AutomorphicRepresentation.Rep,structure,hides Mathlib's
+AutomorphicRepresentation.Rep.Rec,8813,Rep,AutomorphicRepresentation.Rep,structure,hides Mathlib's
+AutomorphicRepresentation.Rep.RecAt,8800,Rep,AutomorphicRepresentation.Rep,structure,hides Mathlib's
+AutomorphicRepresentation.Rep.RecFin,8810,Rep,AutomorphicRepresentation.Rep,structure,hides Mathlib's
+AutomorphicRepresentationsGL.CharCusp,1636,IsCusp,AutomorphicRepresentationsGL.IsCusp,def,hides Mathlib's
+AutomorphicRepresentationsGL.Cusp,682,IsCusp,AutomorphicRepresentationsGL.IsCusp,def,hides Mathlib's
+AutomorphicRepresentationsGL.Cusp.cj,729,IsConj,AutomorphicRepresentationsGL.IsConj,def,hides Mathlib's
+AutomorphicRepresentationsGL.Cusp.orElse,685,IsCusp,AutomorphicRepresentationsGL.IsCusp,def,hides Mathlib's
+AutomorphicRepresentationsGL.HeckeM,4339,borel,AutomorphicRepresentationsGL.borel,def,hides Mathlib's
+AutomorphicRepresentationsGL.T.ParOps,2535,IsConj,AutomorphicRepresentationsGL.IsConj,def,hides Mathlib's
+CompletedLFunctionResults.Contra,9324,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+CompletedLFunctionResults.Contra,9324,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+CompletedLFunctionResults.IsAbs,9326,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+Cover.Compl.len_of,29062,of,Cover.Compl.of,def,hides Mathlib's
+Cover.Compl.of,29060,Compl,Cover.Compl,class,hides Mathlib's
+EtaleCohomologyTheory.cmp_symm_smul_toZModPow,7552,cmp,EtaleCohomologyTheory.cmp,def,hides Mathlib's
+EtaleCohomologyTheory.cmp_symm_smul_toZModPow,7552,cmp,EtaleCohomologyTheory.cmp,def,hides Mathlib's
+EtaleCohomologyTheory.cmp_toZModPow_smul,7549,cmp,EtaleCohomologyTheory.cmp,def,hides Mathlib's
+EtaleCohomologyTheory.cmp_toZModPow_smul,7549,cmp,EtaleCohomologyTheory.cmp,def,hides Mathlib's
+EtaleCohomologyTheory.levelCohomologyEquiv,7605,cmp,EtaleCohomologyTheory.cmp,def,hides Mathlib's
+EtaleCohomologyTheory.mulN,7555,cmp,EtaleCohomologyTheory.cmp,def,hides Mathlib's
+EtaleCohomologyTheory.mulN,7555,cmp,EtaleCohomologyTheory.cmp,def,hides Mathlib's
+EtaleCohomologyTheory.mulN,7555,cmp,EtaleCohomologyTheory.cmp,def,hides Mathlib's
+FiniteCoverTheory.Statement.Always,15962,Flow,GaussianFoundations.Flow,structure,"ambiguous with Mathlib's, settled by type"
+FiniteCoverTheory.Statement.Always,15962,Flow,GaussianFoundations.Flow,structure,"ambiguous with Mathlib's, settled by type"
+FiniteCoverTheory.Statement.ArtinAtEveryPrime,18033,IsAlgebraic,FiniteCoverTheory.Statement.IsAlgebraic,def,hides Mathlib's
+FiniteCoverTheory.Statement.ArtinAtEveryPrime,18033,IsIrreducible,FiniteCoverTheory.Statement.IsIrreducible,def,hides Mathlib's
+FormsAsCovers.Statement.IsCover,15347,Flow,GaussianFoundations.Flow,structure,"ambiguous with Mathlib's, settled by type"
+GaussianFoundations.Agreement,13272,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Class.HasMap,12646,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Class.IsCopyClosedClass,12196,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Class.IsCountable,12503,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Class.adjoin,11441,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Class.adjoin,11441,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Class.gen,11439,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Class.image,11430,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Class.image,11430,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Class.image,11430,comap,GaussianFoundations.Class.comap,def,hides Mathlib's
+GaussianFoundations.Class.isCountable_iSup,12505,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Constants.algebraic,12450,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Constants.expr,12448,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Constants.regular,12452,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Constants.sheaves,12454,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Constants.sheavesOff,12456,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Curve,12681,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Curve,12681,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Curve.Alg,12705,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Curve.Div.part,13007,of,GaussianFoundations.Curve.Div.of,def,hides Mathlib's
+GaussianFoundations.Curve.Expr,12703,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Curve.IsSubfield,12955,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Curve.MovingDivIn,12963,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Curve.MovingIn,12960,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Curve.Point,12792,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Curve.Point,12792,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Curve.Reg,12707,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Degrees,10603,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Ext.Keeps,11847,Ext,GaussianFoundations.Ext,def,hides Mathlib's
+GaussianFoundations.Ext.KeepsSlopes,11867,Ext,GaussianFoundations.Ext,def,hides Mathlib's
+GaussianFoundations.Flag.Simple,17103,Flag,GaussianFoundations.Flag,structure,hides Mathlib's
+GaussianFoundations.Flag.antitone,11926,Flag,GaussianFoundations.Flag,structure,hides Mathlib's
+GaussianFoundations.Flag.comp,12072,Flag,GaussianFoundations.Flag,structure,hides Mathlib's
+GaussianFoundations.Flag.const,12085,Flag,GaussianFoundations.Flag,structure,hides Mathlib's
+GaussianFoundations.Flag.ind,12076,Flag,GaussianFoundations.Flag,structure,hides Mathlib's
+GaussianFoundations.Flag.map,14186,Flag,GaussianFoundations.Flag,structure,hides Mathlib's
+GaussianFoundations.Flag.ofVar,12036,Flag,GaussianFoundations.Flag,structure,hides Mathlib's
+GaussianFoundations.Flag.shift,12089,Flag,GaussianFoundations.Flag,structure,hides Mathlib's
+GaussianFoundations.Flow.line,12222,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Hom.toPHom,11486,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Ideles.U,13859,Class,GaussianFoundations.Ideles.Class,def,hides Mathlib's
+GaussianFoundations.Ideles.primeClass,13844,Class,GaussianFoundations.Ideles.Class,def,hides Mathlib's
+GaussianFoundations.Integers.Above,11779,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Integers.Acts,11752,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Integers.Cover,11785,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Integers.Large,11873,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Integers.Large,11873,Ext,GaussianFoundations.Ext,def,hides Mathlib's
+GaussianFoundations.Integers.Large,11873,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Integers.Large,11873,Ext,GaussianFoundations.Ext,def,hides Mathlib's
+GaussianFoundations.Integers.Large,11873,Ext,GaussianFoundations.Ext,def,hides Mathlib's
+GaussianFoundations.Integers.Large,11873,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Integers.Realisation,15133,Ext,GaussianFoundations.Ext,def,hides Mathlib's
+GaussianFoundations.Integers.Realisation,15133,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Integers.Realisation,15133,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.IsGeneric,12676,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Lin.Sub.ker,10281,comap,GaussianFoundations.Lin.Sub.comap,def,hides Mathlib's
+GaussianFoundations.Lin.SubspaceFlag,14303,Flag,GaussianFoundations.Flag,structure,hides Mathlib's
+GaussianFoundations.Mat.comp,10173,of,GaussianFoundations.Mat.of,def,hides Mathlib's
+GaussianFoundations.Mat.pull,10178,of,GaussianFoundations.Mat.of,def,hides Mathlib's
+GaussianFoundations.Motives.AllCurves,17249,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.AllCurves,17249,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.AllCurves,17249,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.AllCurves,17249,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.AllCurves,17249,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.AllCurves,17249,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.AllCurves,17249,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.AllCurves,17249,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.Appendix,17262,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.Appendix,17262,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.Appendix,17262,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.Appendix,17262,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.Appendix,17262,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.Appendix,17262,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.Frobenii.EnoughCurves,17199,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.Frobenii.EnoughCurves,17199,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.Frobenii.EnoughCurves,17199,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.HasTower,17244,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.Restriction,17241,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.Tower,16811,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.Tower,16811,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.Tower,16811,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.Tower,16811,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.Tower,16811,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.Tower,16811,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Motives.Tower,16811,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.MovingDivisors,13019,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.MovingDivisors,13019,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.MovingDivisors,13019,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Neutral,11184,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Neutral,11184,comap,GaussianFoundations.Lin.Sub.comap,def,"ambiguous with Mathlib's, settled by type"
+GaussianFoundations.On,10579,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.On,10579,comap,GaussianFoundations.Lin.Sub.comap,def,"ambiguous with Mathlib's, settled by type"
+GaussianFoundations.PHom,11478,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.PPoint,12270,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.PartialRankEmbedding,11507,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.PartialRankEmbedding.orElse,12739,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Points.CurveOf,18931,Ext,GaussianFoundations.Ext,def,hides Mathlib's
+GaussianFoundations.Points.IsExample,19039,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Points.Point.Over,18797,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Points.PointsAreZeros,19018,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Points.ZerosArePoints,19023,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Probe.Bounds,14011,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Probe.Rich,14031,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Probe.Shape,13997,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.Sections.Dom,12485,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Sheaf.Lies,10904,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Sheaf.Lies,10904,comap,GaussianFoundations.Lin.Sub.comap,def,"ambiguous with Mathlib's, settled by type"
+GaussianFoundations.Sheaf.images,11249,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.Sheaf.images,11249,Class,GaussianFoundations.Class,def,hides Mathlib's
+GaussianFoundations.SlidingFunctions.Extension,17567,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.SlidingFunctions.Frobenius.Realises,17583,IsIrreducible,GaussianFoundations.SlidingFunctions.IsIrreducible,def,hides Mathlib's
+GaussianFoundations.SlidingFunctions.Ground,17721,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.SlidingFunctions.Ground,17721,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.SlidingFunctions.Ground,17721,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.SlidingFunctions.Ground,17721,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.SlidingFunctions.Motive,15927,IsIrreducible,GaussianFoundations.SlidingFunctions.IsIrreducible,def,hides Mathlib's
+GaussianFoundations.SlidingFunctions.Tower.Curves,17700,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.SlidingFunctions.Tower.Curves,17700,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.SlidingFunctions.Tower.Curves,17700,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.SlidingFunctions.Tower.HasLFunctions,17714,Flow,GaussianFoundations.Flow,structure,hides Mathlib's
+GaussianFoundations.closed_neutral,11191,Class,GaussianFoundations.Class,def,hides Mathlib's
+GeneralLinearForms.Langlands.Cover.CoversHaveRealPlace,23296,Flow,GaussianFoundations.Flow,structure,"ambiguous with Mathlib's, settled by type"
+GeneralLinearForms.Langlands.Cover.Good,23298,Flow,GaussianFoundations.Flow,structure,"ambiguous with Mathlib's, settled by type"
+GeneralLinearForms.Langlands.Cover.OneGroup,23274,Flow,GaussianFoundations.Flow,structure,"ambiguous with Mathlib's, settled by type"
+GeneralLinearForms.MainStatements₂.Foundations,19842,IsInvariant,GeneralLinearForms.MainStatements₂.IsInvariant,def,hides Mathlib's
+GeneralLinearForms.MainStatements₂.Foundations,19842,IsInvariant,GeneralLinearForms.MainStatements₂.IsInvariant,def,hides Mathlib's
+GeneralLinearForms.MainStatements₂.Group.IsCharacter,20946,Group,GeneralLinearForms.MainStatements₂.Group.Group,class,hides Mathlib's
+GeneralLinearForms.MainStatements₂.LanglandsGroupUniqueness.Aligned,21302,Graph,GeneralLinearForms.MainStatements₂.LanglandsGroupUniqueness.Graph,structure,hides Mathlib's
+GeneralLinearForms.MainStatements₂.LanglandsGroupUniqueness.Same,21307,Rel,GeneralLinearForms.MainStatements₂.LanglandsGroupUniqueness.Rel,abbrev,hides Mathlib's
+GeneralLinearForms.MainStatements₂.LanglandsGroupUniqueness.SameClasses,21273,Rel,GeneralLinearForms.MainStatements₂.LanglandsGroupUniqueness.Rel,abbrev,hides Mathlib's
+GeneralLinearForms.MainStatements₂.LanglandsGroupUniqueness.SameClasses,21273,Rel,GeneralLinearForms.MainStatements₂.LanglandsGroupUniqueness.Rel,abbrev,hides Mathlib's
+GeneralLinearForms.MainStatements₂.LanglandsGroupUniqueness.SameClasses,21273,Rel,GeneralLinearForms.MainStatements₂.LanglandsGroupUniqueness.Rel,abbrev,hides Mathlib's
+GeneralLinearForms.MainStatements₂.Params.Sources,21615,IsAdic,GeneralLinearForms.MainStatements₂.Recip.IsAdic,def,"ambiguous with Mathlib's, settled by type"
+GeneralLinearForms.MainStatements₂.Weil2.Candidate,21396,Group,GeneralLinearForms.MainStatements₂.Weil2.Group,class,hides Mathlib's
+GeneralLinearForms.MainStatements₂.generated,19710,IsInvariant,GeneralLinearForms.MainStatements₂.IsInvariant,def,hides Mathlib's
+GeneralLinearForms.Unique.Image.Primitive,21766,Rep,ModelCorollaries.Statement.Rep,structure,"ambiguous with Mathlib's, settled by type"
+GeneralLinearForms.Unique.IrrOn,19644,Rep,ModelCorollaries.Statement.Rep,structure,"ambiguous with Mathlib's, settled by type"
+LanglandsGroupTheory.Equipped,15257,Class,GaussianFoundations.Class,def,"ambiguous with Mathlib's, settled by type"
+LanglandsGroupTheory.Represents,14109,Flow,GaussianFoundations.Flow,structure,"ambiguous with Mathlib's, settled by type"
+LocalCorrespondence.All,8259,Ext,LocalCorrespondence.Ext,def,hides Mathlib's
+LocalCorrespondence.Ext.Im,8059,Ext,LocalCorrespondence.Ext,def,hides Mathlib's
+LocalCorrespondence.Ext.Over,8265,Ext,LocalCorrespondence.Ext,def,hides Mathlib's
+LocalCorrespondence.Ext.deg,8053,Ext,LocalCorrespondence.Ext,def,hides Mathlib's
+LocalCorrespondence.Ext.nm,8055,Ext,LocalCorrespondence.Ext,def,hides Mathlib's
+LocalCorrespondence.Ext.tr,8057,Ext,LocalCorrespondence.Ext,def,hides Mathlib's
+LocalCorrespondence.IsEps,8232,Ext,LocalCorrespondence.Ext,def,hides Mathlib's
+LocalCorrespondence.LocalDataNonempty,8268,Ext,LocalCorrespondence.Ext,def,hides Mathlib's
+LocalCorrespondence.LocalDataNonempty,8268,Ext,LocalCorrespondence.Ext,def,hides Mathlib's
+LocalCorrespondence.Natural,8282,Ext,LocalCorrespondence.Ext,def,hides Mathlib's
+LocalCorrespondence.WD.IsInd,8099,Ext,LocalCorrespondence.Ext,def,hides Mathlib's
+LocalCorrespondence.WD.IsRes,8096,Ext,LocalCorrespondence.Ext,def,hides Mathlib's
+Maass.HardSubspace₂.Separating,15241,Class,GaussianFoundations.Class,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.AbelianCuspForms.Constituent,19179,Rep,MainClauses.AbelianCuspForms.Rep,structure,hides Mathlib's
+MainClauses.AbelianCuspForms.Constituent,19179,Irreducible,MainClauses.AbelianCuspForms.Irreducible,structure,hides Mathlib's
+MainClauses.AbelianCuspForms.Correspondence,19332,Rep,MainClauses.AbelianCuspForms.Rep,structure,hides Mathlib's
+MainClauses.AbelianCuspForms.CorrespondenceFinite,19316,Rep,MainClauses.AbelianCuspForms.Rep,structure,hides Mathlib's
+MainClauses.AbelianCuspForms.CorrespondenceFinite,19316,Rep,MainClauses.AbelianCuspForms.Rep,structure,hides Mathlib's
+MainClauses.AbelianCuspForms.GaloisForm,19297,Rep,MainClauses.AbelianCuspForms.Rep,structure,hides Mathlib's
+MainClauses.AbelianCuspForms.GaloisForm,19297,Rep,MainClauses.AbelianCuspForms.Rep,structure,hides Mathlib's
+MainClauses.AbelianCuspForms.GaloisForm,19297,Rep,MainClauses.AbelianCuspForms.Rep,structure,hides Mathlib's
+MainClauses.AbelianCuspForms.IsSum,19292,Rep,MainClauses.AbelianCuspForms.Rep,structure,hides Mathlib's
+MainClauses.AbelianCuspForms.IsSum,19292,Rep,MainClauses.AbelianCuspForms.Rep,structure,hides Mathlib's
+MainClauses.AbelianCuspForms.MatchesSystem,19185,Rep,MainClauses.AbelianCuspForms.Rep,structure,hides Mathlib's
+MainClauses.AbelianCuspForms.WeilOfWeightOne,19287,Rep,MainClauses.AbelianCuspForms.Rep,structure,hides Mathlib's
+MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.cuspidalInertia,29694,IsCusp,MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.IsCusp,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.AbelGeometry.FontaineMazur,33872,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.AbelGeometry.Pairs,33868,Rep,MainClauses.AbelianCuspForms.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.AbelGeometry.PotentiallyGoodAt,33836,IsBaseChange,MainClauses.AbelianCuspForms.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.AllSums.Bijection,32586,Rep,MainClauses.ArithmeticGeometry.AllSums.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.AllSums.Bijection,32586,Rep,MainClauses.ArithmeticGeometry.AllSums.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.AllSums.Bijection,32586,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.AllSums.Bijection,32586,Rep,MainClauses.ArithmeticGeometry.AllSums.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.AllSums.Bijection,32586,Rep,MainClauses.ArithmeticGeometry.AllSums.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.AllSums.Bijection,32586,Rep,MainClauses.ArithmeticGeometry.AllSums.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.AllSums.Characters,32611,Rep,MainClauses.ArithmeticGeometry.AllSums.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.AllSums.Characters,32611,Rep,MainClauses.ArithmeticGeometry.AllSums.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.AllSums.Characters,32611,Rep,MainClauses.ArithmeticGeometry.AllSums.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.AllSums.Composite,32654,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.AllSums.Conjugates,32607,Rep,MainClauses.ArithmeticGeometry.AllSums.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.AllSums.Conjugates,32607,Rep,MainClauses.ArithmeticGeometry.AllSums.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.AllSums.Conjugates,32607,IsConj,AutomorphicRepresentationsGL.IsConj,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.AllSums.Covers,32676,Flow,GaussianFoundations.Flow,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.AllSums.CuspForms,32664,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.AllSums.CuspForms,32664,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.AllSums.Extensions,32603,Rep,MainClauses.ArithmeticGeometry.AllSums.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.AllSums.Extensions,32603,Rep,MainClauses.ArithmeticGeometry.AllSums.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.AllSums.Extensions,32603,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.AllSums.Families,32633,Rep,MainClauses.ArithmeticGeometry.AllSums.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.AllSums.Families,32633,Rep,MainClauses.ArithmeticGeometry.AllSums.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.AllSums.Families,32633,Rep,MainClauses.ArithmeticGeometry.AllSums.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.AllSums.Globalises,32631,Rep,MainClauses.ArithmeticGeometry.AllSums.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.AllSums.IsDual,32651,Rep,MainClauses.ArithmeticGeometry.AllSums.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.AllSums.Operations,32599,Rep,MainClauses.ArithmeticGeometry.AllSums.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.AllSums.Operations,32599,Rep,MainClauses.ArithmeticGeometry.AllSums.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.AllSums.Operations,32599,Rep,MainClauses.ArithmeticGeometry.AllSums.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.Chow.RingResult,25906,Composition,MainClauses.ArithmeticGeometry.Chow.Composition,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.Complete.TateTwistSubquotients,26865,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Complete.TateTwistSubquotients,26865,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Congruence.Attached,31037,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Congruence.Belongs,31055,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Congruence.Hecke,31042,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Congruence.IsVector,31080,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Congruence.Selberg,30948,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Congruence.Selberg,30948,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Congruence.Tie,31083,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Congruence.Tie,31083,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Congruence.Tie,31083,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Congruence.Tie,31083,IsAlgebraic,FiniteCoverTheory.Statement.IsAlgebraic,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Congruence.Tie,31083,IsAlgebraic,FiniteCoverTheory.Statement.IsAlgebraic,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Congruence.Tie,31083,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Congruence.Tie,31083,IsAlgebraic,FiniteCoverTheory.Statement.IsAlgebraic,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Congruence.Tie,31083,IsAlgebraic,FiniteCoverTheory.Statement.IsAlgebraic,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.CoverRepresentations.CoverEveryPlace.Result,23353,Flow,GaussianFoundations.Flow,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.DescentOverNumberFields.CuspidalRepresentation,31157,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.DescentOverNumberFields.Descent,31214,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.DescentOverNumberFields.Descent,31214,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.DescentOverNumberFields.Descent,31214,IsInvariant,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsInvariant,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.DescentOverNumberFields.Descent,31214,IsAlgebraic,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsAlgebraic,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.DescentOverNumberFields.Descent,31214,IsAlgebraic,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsAlgebraic,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.DescentOverNumberFields.Descent,31214,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.DescentOverNumberFields.Descent,31214,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.DescentOverNumberFields.Descent,31214,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.DescentOverNumberFields.Descent,31214,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.DescentOverNumberFields.Descent,31214,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.DescentOverNumberFields.Descent,31214,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.DescentOverNumberFields.Descent,31214,IsInvariant,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsInvariant,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.DescentOverNumberFields.Descent,31214,IsInvariant,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsInvariant,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.DescentOverNumberFields.Descent,31214,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.DescentOverNumberFields.Descent,31214,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.DescentOverNumberFields.Descent,31214,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.DescentOverNumberFields.Descent,31214,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.DescentOverNumberFields.Descent,31214,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.DescentOverNumberFields.Descent,31214,IsInvariant,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsInvariant,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.DescentOverNumberFields.Descent,31214,IsInvariant,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsInvariant,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.DescentOverNumberFields.Descent,31214,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.DescentOverNumberFields.FontaineMazur,31282,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsConjugate,31185,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Eigen.Forms,22837,IsInvariant,GeneralLinearForms.MainStatements₂.IsInvariant,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Eigen.Forms,22837,IsInvariant,GeneralLinearForms.MainStatements₂.IsInvariant,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Eigen.Spectrum,22864,IsInvariant,GeneralLinearForms.MainStatements₂.IsInvariant,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Eigen.Tempered,22849,IsInvariant,GeneralLinearForms.MainStatements₂.IsInvariant,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Etale.IsRealization,23896,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Field.Belongs,24550,Rep,MainClauses.AbelianCuspForms.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Field.Belongs,24550,Rep,MainClauses.AbelianCuspForms.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Field.Belongs,24550,Rep,MainClauses.AbelianCuspForms.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Field.Converse,24564,Rep,MainClauses.AbelianCuspForms.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Field.GeometricRepresentations,24287,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Field.IsGaloisSide,24258,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.FiniteType.Constituents,35213,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.FiniteType.IsotypicParts,35308,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.FlathDecomposition.Components.HasLocalComponents,30847,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.FlathDecomposition.Components.IsProduct,30860,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.FlathDecomposition.Factorisation,30877,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.FlathDecomposition.Factorisation,30877,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.FlathDecomposition.Uniqueness,30881,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.FlathDecomposition.Uniqueness,30881,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Formal.ArtinAdicComplexComparison,24864,Rep,MainClauses.ArithmeticGeometry.Formal.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.Agreement,24761,IsAlgebraic,MainClauses.ArithmeticGeometry.FunctorialOperations.IsAlgebraic,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.AlgebraicLifts,24688,IsAlgebraic,MainClauses.ArithmeticGeometry.FunctorialOperations.IsAlgebraic,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.Composite,24808,IsAlgebraic,MainClauses.ArithmeticGeometry.FunctorialOperations.IsAlgebraic,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.Composite,24808,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.Existence,24819,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.Existence,24819,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.ForPairs,24816,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.ForPairs,24816,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.FormalLifts,25054,IsAlgebraic,MainClauses.ArithmeticGeometry.FunctorialOperations.IsAlgebraic,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.FormalLifts,25054,IsAlgebraic,MainClauses.ArithmeticGeometry.FunctorialOperations.IsAlgebraic,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.FormalLifts,25054,IsAlgebraic,MainClauses.ArithmeticGeometry.FunctorialOperations.IsAlgebraic,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.FormalLifts,25054,IsAlgebraic,MainClauses.ArithmeticGeometry.FunctorialOperations.IsAlgebraic,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.FormalLifts,25054,IsAlgebraic,MainClauses.ArithmeticGeometry.FunctorialOperations.IsAlgebraic,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.FormalLifts,25054,IsAlgebraic,MainClauses.ArithmeticGeometry.FunctorialOperations.IsAlgebraic,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.FormalLifts,25054,IsAlgebraic,MainClauses.ArithmeticGeometry.FunctorialOperations.IsAlgebraic,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.FormalLifts,25054,IsAlgebraic,MainClauses.ArithmeticGeometry.FunctorialOperations.IsAlgebraic,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.InducedWeilDeligne,25067,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.Induction,24802,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.Induction,24802,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.Named,24599,IsAlgebraic,MainClauses.ArithmeticGeometry.FunctorialOperations.IsAlgebraic,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.PureComposite,25073,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.PureComposite,25073,IsAlgebraic,MainClauses.ArithmeticGeometry.FunctorialOperations.IsAlgebraic,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.Tensor,24785,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.Twist,24793,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.Twist,24793,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.Twist,24793,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.FunctorialOperations.UnitaryTrick,25043,IsAlgebraic,MainClauses.ArithmeticGeometry.FunctorialOperations.IsAlgebraic,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Infinity.Component,31419,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Infinity.Result,31430,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Infinity.Result,31430,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Infinity.Result,31430,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.IsExact,19504,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.IsobaricReciprocityFor,22460,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Joint.Algebraic,25466,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Joint.Chebotarev,25425,Distribution,MainClauses.ArithmeticGeometry.Joint.Distribution,abbrev,hides Mathlib's
+MainClauses.ArithmeticGeometry.Joint.Cohomology,25471,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Joint.Governs,25441,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Joint.Groups,25457,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Joint.Groups,25457,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Joint.Groups,25457,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Joint.Groups,25457,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Joint.Sums,25450,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Joint.Sums,25450,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Joint.Sums,25450,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Joint.family,25404,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.Clifford,25285,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.Clifford,25285,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.Clifford,25285,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.Clifford,25285,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.Clifford,25285,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.Clifford,25285,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.Clifford,25285,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.CyclicDescent,25282,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.Extension,25276,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.Extension,25276,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.Extension,25276,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.ForSquares,33953,IsSquare,MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.IsSquare,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.HasEntries,25165,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.Squares,25238,IsSquare,MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.IsSquare,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.Squares,25238,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.composite,25167,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.MaassFormsAdelic.Converse,25003,Normal,GeneralLinearForms.MainStatements₂.Classical2.Normal,class,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.MaassFormsAdelic.Converse,25003,Normal,GeneralLinearForms.MainStatements₂.Classical2.Normal,class,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.MaassFormsAdelic.IsSource,24986,Normal,GeneralLinearForms.MainStatements₂.Classical2.Normal,class,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.MaassFormsAdelic.IsSource,24986,Normal,GeneralLinearForms.MainStatements₂.Classical2.Normal,class,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.MaassFormsAdelic.Result,25007,Normal,GeneralLinearForms.MainStatements₂.Classical2.Normal,class,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.MaassFormsAdelic.Result,25007,Normal,GeneralLinearForms.MainStatements₂.Classical2.Normal,class,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.MaassFormsAdelic.Systems,24957,Normal,GeneralLinearForms.MainStatements₂.Classical2.Normal,class,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Model.AdicReciprocity,23721,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Model.Carries,23571,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Model.Carries,23571,IsConj,AutomorphicRepresentationsGL.IsConj,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Model.Forms,23587,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Model.Forms,23587,IsConj,AutomorphicRepresentationsGL.IsConj,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Model.Forms,23587,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Model.Forms,23587,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Model.GrandRiemann,23636,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Model.GrandRiemann,23636,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Model.OneRepresentation,23579,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Model.Ramanujan,23632,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Model.StrongArtin,23645,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Name.Cases,25577,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Name.Conjugate,25580,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Name.Conjugate,25580,IsField,MainClauses.ArithmeticGeometry.Name.IsField,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.Name.OverField,25541,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Name.OverField,25541,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Name.OverField,25541,IsField,MainClauses.ArithmeticGeometry.Name.IsField,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.Newform.IsLocalGlobal,24346,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Newform.LocalGlobal,24360,Normal,GeneralLinearForms.MainStatements₂.Classical2.Normal,class,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Newform.LocalGlobal,24360,Normal,GeneralLinearForms.MainStatements₂.Classical2.Normal,class,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Param.Bijection,23082,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.Param.Bijection,23082,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.Param.Bijection,23082,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.Param.Conjugates,23100,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.Param.Conjugates,23100,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.Param.Conjugates,23100,IsConj,AutomorphicRepresentationsGL.IsConj,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Param.Extensions,23095,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.Param.Extensions,23095,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.Param.Extensions,23095,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Param.Galois,23104,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.Param.Operations,23091,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.Param.Operations,23091,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.Param.Operations,23091,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.Param.ParametersDualUnderIso,23497,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.Param.TwoGroups,23115,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.Param.TwoGroups,23115,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.Projector.IsGaloisSide,24403,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.ProperChow.Motive,26920,IsAlgebraic,MainClauses.ArithmeticGeometry.ProperChow.IsAlgebraic,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.ProperChow.Motive,26920,IsAlgebraic,MainClauses.ArithmeticGeometry.ProperChow.IsAlgebraic,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Purity.Criterion,31725,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Purity.Criterion,31725,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Purity.Criterion,31725,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Purity.HasParts,31682,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Purity.IsIntegralSummand,31714,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Purity.IsIntegralSummand,31714,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Purity.Pieces,31734,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Purity.Pieces,31734,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Purity.Systems,31731,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Purity.Unramified,31739,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Purity.Unramified,31739,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Purity.Unramified,31739,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.Ex.Representations,34028,IsAlgebraic,MainClauses.ArithmeticGeometry.FunctorialOperations.IsAlgebraic,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.Hom.Composition,34181,IsAlgebraic,MainClauses.ArithmeticGeometry.FunctorialOperations.IsAlgebraic,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.Hom.Result,34213,Composition,MainClauses.ArithmeticGeometry.Rest.Hom.Composition,structure,hides Mathlib's
+MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.Above,34357,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.Commutes,34341,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.Commutes,34341,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.CommutesWithLifts,34349,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.CommutesWithLifts,34349,IsAlgebraic,MainClauses.ArithmeticGeometry.FunctorialOperations.IsAlgebraic,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.Composite,34297,IsAlgebraic,MainClauses.ArithmeticGeometry.FunctorialOperations.IsAlgebraic,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.Composite,34297,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.Existence,34306,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.InducedAt,34391,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.Induction,34290,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.Induction,34290,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.Operations,34309,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.OperationsAwayFromEll,34354,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.ReciprocityDirectSums,34264,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.ReciprocityDirectSums,34264,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.Subquotient,34270,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.SubquotientAt,34389,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.SubquotientsInductionsAboveEll,34893,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.SubquotientsInductionsAwayFromEll,34400,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.Tensor,34273,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.Twist,34281,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.Twist,34281,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.Twist,34281,Rep,MainClauses.ArithmeticGeometry.FunctorialOperations.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Rest.ZerosAndPoles.IsOrder,33584,IsComplete,MainClauses.ArithmeticGeometry.Rest.ZerosAndPoles.IsComplete,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Rest.ZerosAndPoles.IsOrder,33584,IsComplete,MainClauses.ArithmeticGeometry.Rest.ZerosAndPoles.IsComplete,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Rest.ZerosAndPoles.Orders,33594,IsComplete,MainClauses.ArithmeticGeometry.Rest.ZerosAndPoles.IsComplete,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.SemisimpleFunctionalEquation,22420,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Transfer.BaseChange,22941,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Transfer.BaseChange,22941,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Transfer.BaseChange,22941,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Transfer.CuspidalityCriterion,22956,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Transfer.CuspidalityCriterion,22956,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Transfer.Descent,22976,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Transfer.Galois,22965,IsConj,AutomorphicRepresentationsGL.IsConj,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Transfer.Galois,22965,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Transfer.Galois,22965,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Transfer.GlobalParameters,23009,multiplicity,MainClauses.ArithmeticGeometry.Transfer.multiplicity,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Transfer.Mackey,22960,IsConj,AutomorphicRepresentationsGL.IsConj,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Transfer.Mackey,22960,IsConj,AutomorphicRepresentationsGL.IsConj,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Transfer.Mackey,22960,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Transfer.Mackey,22960,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Transfer.Reciprocity,22952,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Transfer.TransferOnLanglandsGroup,22980,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.Twist.Descent,25325,IsBaseChange,MainClauses.ArithmeticGeometry.Transfer.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.WeightMonodromyEveryPrime.FontaineMazur,25646,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,hides Mathlib's
+MainClauses.ArithmeticGeometry.WeilDeligneForm,23213,Rep,MainClauses.ArithmeticGeometry.Param.Rep,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.ArithmeticGeometry.Zeros.PresentationsExist,37238,Flow,GaussianFoundations.Flow,structure,"ambiguous with Mathlib's, settled by type"
+MainClauses.IntegralRep.Basics,18546,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Basics,18546,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Basics,18546,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Basics,18546,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Basics,18546,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Basics,18546,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Basics,18546,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Basics,18546,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Basics,18546,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Basics,18546,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Coefficients,18663,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Coefficients,18663,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Coefficients,18663,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.FunctionalEquation,18655,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.FunctionalEquation,18655,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.HasMeromorphicLFunction,18580,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.IsCompletion,18620,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.IsPartialLFunctionPoleCleared,18572,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.IsPure,18558,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.IsPure,18558,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.IsUniqueCompletion,18645,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.IsWeakCompletion,18635,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.MeromorphicContinuation,18659,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.ObeysRiemann,18584,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Purity,18569,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.HasEulerProduct,18536,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.HasExponent,18501,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.HasWeight,18518,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.HasWeight,18518,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.IsConstituent,18472,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.IsConstituent,18472,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.IsDirectSum,18487,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.IsDirectSum,18487,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.IsGood,18506,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.IsIntegral,18504,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.IsIrreducible,18464,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.IsIso,18484,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.IsIso,18484,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.IsLocalPolynomial,18527,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.IsOmitted,18539,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.IsOmitted,18539,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.IsPiece,18521,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.IsPiece,18521,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.IsPiece,18521,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.IsQuotientMap,18466,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.IsQuotientMap,18466,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.IsStable,18462,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.Series,18474,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.Series,18474,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.Series.count,18499,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.augmentation,18524,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.eulerFactor,18533,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.localPolynomial,18531,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Rep.mat,18460,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.Riemann,18591,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.RiemannForPieces,18594,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+MainClauses.IntegralRep.RiemannForPieces,18594,Rep,MainClauses.IntegralRep.Rep,structure,hides Mathlib's
+ModelCorollaries.Statement.Claims,17957,Flow,GaussianFoundations.Flow,structure,"ambiguous with Mathlib's, settled by type"
+ModelCorollaries.Statement.Corresponds,17893,Rep,ModelCorollaries.Statement.Rep,structure,hides Mathlib's
+ModelCorollaries.Statement.Irreducibles,17887,Rep,ModelCorollaries.Statement.Rep,structure,hides Mathlib's
+ModelCorollaries.Statement.Irreducibles,17887,IsIrreducible,ModelCorollaries.Statement.IsIrreducible,def,hides Mathlib's
+ModelCorollaries.Statement.Lemma42,17902,Rep,ModelCorollaries.Statement.Rep,structure,hides Mathlib's
+ModelCorollaries.Statement.Lemma42,17902,IsIrreducible,ModelCorollaries.Statement.IsIrreducible,def,hides Mathlib's
+ModelCorollaries.Statement.Theorem51,17936,IsIrreducible,ModelCorollaries.Statement.IsIrreducible,def,hides Mathlib's
+PadicHodge.T.AmaxCoefficientProperties,5375,mu,PadicHodge.mu,def,hides Mathlib's
+SectionsAndComplements.Close.BlockLifts.Functorial,31836,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.FunctorialLifts.Representations,32822,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.FunctorialLifts.Squares,32774,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.FunctorialLifts.TensorInductionAsaiLifts,32865,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Algebraic,33251,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Algebraic,33251,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Algebraic,33251,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Chebotarev,33197,Distribution,SectionsAndComplements.Close.Gb.Distribution,abbrev,hides Mathlib's
+SectionsAndComplements.Close.Gb.Cohomology,33256,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Components,33260,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Components,33260,IsField,SectionsAndComplements.Close.Gb.IsField,structure,hides Mathlib's
+SectionsAndComplements.Close.Gb.Components,33260,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Components,33260,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Components,33260,IsField,SectionsAndComplements.Close.Gb.IsField,structure,hides Mathlib's
+SectionsAndComplements.Close.Gb.Components,33260,IsField,SectionsAndComplements.Close.Gb.IsField,structure,hides Mathlib's
+SectionsAndComplements.Close.Gb.Components,33260,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Components,33260,IsField,SectionsAndComplements.Close.Gb.IsField,structure,hides Mathlib's
+SectionsAndComplements.Close.Gb.Components,33260,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.GrandRiemann,32998,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Groups,33242,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Groups,33242,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Groups,33242,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Groups,33242,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.HasExponents,32983,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.IsLFunction,32988,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.IsParameter,33166,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Parameters,33171,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Parameters,33171,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Parameters,33171,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Parameters,33171,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Parameters,33171,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Parameters,33171,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Parameters,33171,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Parameters,33171,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Parameters,33171,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Sums,33234,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Sums,33234,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gb.Sums,33234,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gq.Examples,34815,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gq.Signs,34734,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gq.Signs,34734,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gr.IsLFunction,33061,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gr.IsLFunction,33061,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gr.IsParameter,32709,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gr.Poles,33042,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gr.Poles,33042,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gr.Poles,33042,multiplicity,SectionsAndComplements.Close.Gr.multiplicity,def,hides Mathlib's
+SectionsAndComplements.Close.Gr.Poles,33042,multiplicity,SectionsAndComplements.Close.Gr.multiplicity,def,hides Mathlib's
+SectionsAndComplements.Close.Gr.Representations,33050,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gr.Splitting,33399,Group,GeneralLinearForms.MainStatements₂.Weil2.Group,class,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gs.IsAutomorphic,33769,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gs.IsAutomorphic,33769,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gs.IsAutomorphic,33769,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gs.IsAutomorphic,33769,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gs.IsAutomorphic,33769,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gs.IsAutomorphic,33769,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gs.IsAutomorphic,33769,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gs.IsAutomorphic,33769,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gs.IsAutomorphic,33769,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gs.IsRational,33791,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.Descends,33460,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.Descent,33485,IsInvariant,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsInvariant,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.Descent,33485,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.Descent,33485,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.Descent,33485,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.Descent,33485,IsInvariant,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsInvariant,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.Descent,33485,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.Descent,33485,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.Descent,33485,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.Descent,33485,IsInvariant,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsInvariant,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.Descent,33485,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.Descent,33485,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.Descent,33485,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.Descent,33485,IsInvariant,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsInvariant,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.Descent,33485,IsInvariant,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsInvariant,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.Descent,33485,IsInvariant,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsInvariant,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.IsObstruction,33474,IsInvariant,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsInvariant,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.IsObstruction,33474,IsInvariant,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsInvariant,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.IsObstruction,33474,IsInvariant,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsInvariant,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.IsObstruction,33474,IsInvariant,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsInvariant,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.IsObstruction,33474,IsInvariant,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsInvariant,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.IsObstruction,33474,IsInvariant,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsInvariant,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.IsObstruction,33474,IsBaseChange,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsBaseChange,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.IsObstruction,33474,IsInvariant,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsInvariant,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.IsObstruction,33474,IsInvariant,MainClauses.ArithmeticGeometry.DescentOverNumberFields.IsInvariant,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Gu.IsOrder,33522,IsComplete,SectionsAndComplements.Close.Gu.IsComplete,def,hides Mathlib's
+SectionsAndComplements.Close.Gu.IsOrder,33522,IsComplete,SectionsAndComplements.Close.Gu.IsComplete,def,hides Mathlib's
+SectionsAndComplements.Close.LawsOfLifts.Laws,34576,DirectSum,SectionsAndComplements.Close.LawsOfLifts.DirectSum,def,hides Mathlib's
+SectionsAndComplements.Close.NonUnitaryPairs.Contra,32910,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.NonUnitaryPairs.Contra,32910,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.NonUnitaryPairs.Exist,32948,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.NonUnitaryPairs.Exist,32948,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.NonUnitaryPairs.Exist,32948,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.NonUnitaryPairs.Exist,32948,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.NonUnitaryPairs.Exist,32948,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.NonUnitaryPairs.GrandRiemann,32941,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.NonUnitaryPairs.GrandRiemann,32941,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.NonUnitaryPairs.IsAbs,32912,Rep,AutomorphicRepresentation.Rep,structure,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Two.Converse,30759,IsIrreducible,FiniteCoverTheory.Statement.IsIrreducible,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Two.Converse,30759,IsAlgebraic,FiniteCoverTheory.Statement.IsAlgebraic,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.Two.Existence,30767,IsAlgebraic,FiniteCoverTheory.Statement.IsAlgebraic,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.WeilForm.ComplexLifts,32226,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.WeilForm.GlobalParameters,32237,IsIrreducible,MainClauses.ArithmeticGeometry.IsIrreducible,def,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.WeilForm.GrandRiemann,32217,Lists,SectionsAndComplements.Close.WeilForm.Lists,def,hides Mathlib's
+SectionsAndComplements.Close.WeilForm.IsContinuous,32141,Group,GeneralLinearForms.MainStatements₂.Weil2.Group,class,"ambiguous with Mathlib's, settled by type"
+SectionsAndComplements.Close.WeilForm.IsContinuous,32141,Group,GeneralLinearForms.MainStatements₂.Weil2.Group,class,"ambiguous with Mathlib's, settled by type"
+ShtukaTheory.ModelOverPrimes.Tied,28896,Flow,GaussianFoundations.Flow,structure,"ambiguous with Mathlib's, settled by type"
+WeilDeligneTheory.IsPhiG,1421,Ab,WeilDeligneTheory.Ab,abbrev,hides Mathlib's
+WeilDeligneTheory.IsPhiL,1329,Ab,WeilDeligneTheory.Ab,abbrev,hides Mathlib's
+WeilDeligneTheory.globalArtinMap₂,1428,Ab,WeilDeligneTheory.Ab,abbrev,hides Mathlib's
+WeilDeligneTheory.localArtinMap₂,1334,Ab,WeilDeligneTheory.Ab,abbrev,hides Mathlib's
+WeilDeligneTheory.toAb,1327,Ab,WeilDeligneTheory.Ab,abbrev,hides Mathlib's

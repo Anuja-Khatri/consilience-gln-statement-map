@@ -1,0 +1,27 @@
+line,scope,symbols,expands_to,namespace,hygiene_false
+2854,local,Ω,AlgebraicClosure K,PeriodRingTheory,False
+2982,local,R,AlgClosureIntegers O K,PeriodRingTheory,False
+3034,local,𝕎,WittVector p,WittGaussValuation,False
+3036,local,[ ]ₜ,(teichmuller p a : WittVector p O),WittGaussValuation,False
+3038,local,| |ᵥ,v (algebraMap O K a),WittGaussValuation,False
+3153,local,B,GaussNormCompletionRing p hv ρ,PeriodRingTheory,False
+3199,local,B,BB p R C,PeriodRingTheory,False
+3259,local,B,BB p R C,PeriodRingTheory,False
+3301,local,𝐁,BB p (AlgClosureIntegers O K) (CompletedAlgebraicClosure O K),PeriodRingTheory,False
+3324,local,𝒪,AlgClosureIntegers O K,PeriodRingTheory,False
+3384,local,R,AlgClosureIntegers O K,PeriodRingTheory,False
+3433,local,t,tB p R C,PeriodRingTheory,False
+3455,local,B,BB p R C,PeriodRingTheory,False
+3496,local,R,AlgClosureIntegers O K,PeriodRingTheory,False
+3498,local,C,CompletedAlgebraicClosure O K,PeriodRingTheory,False
+3526,local,𝒪,AlgClosureIntegers O K,PeriodRingTheory,False
+3528,local,𝐂,CompletedAlgebraicClosure O K,PeriodRingTheory,False
+3530,local,B,BB p (AlgClosureIntegers O K) (CompletedAlgebraicClosure O K),PeriodRingTheory,False
+3673,local,㏒,lg ℓ (PadicAlgClosureIntegers₄ ℓ) (PadicComplexCompletion ℓ),FontaineMazurTheory.Local.Periods.Range,False
+6294,local,𝒜,MvPolynomial.homogeneousSubmodule (Fin (n + 1)) R,AlgebraicGeometry.ProjSpace,False
+10943,scoped, ⊠ ,Sheaves.product,GaussianFoundations.Sheaf,False
+18280,scoped,dist₁,@Dist.dist (GaussianFoundations.Flag _) (@PseudoMetricSpace.toDist _ (@MetricSpace.toPseudoMetricSpace _ GaussianFoundations.Flag.instMetricSpace)),FiniteCoverTheory.Flags,False
+27287,local,𝒪,Periods.PadicAlgClosureIntegers₄ ℓ,MainClauses.ArithmeticGeometry.Ring,False
+27289,local,𝐂,Periods.PadicComplexCompletion ℓ,MainClauses.ArithmeticGeometry.Ring,False
+27291,local,𝕜,PadicAlgCl ℓ,MainClauses.ArithmeticGeometry.Ring,False
+27679,local,Qbar,AlgebraicClosure ℚ,Weights.Field,False

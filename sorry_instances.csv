@@ -1,0 +1,88 @@
+name,line,class,resolved,prop,result_type
+SymmetricPowerDeduction.instNumberFieldSubtypeOmMemIntermediateFieldRatK,412,NumberField,NumberField,True,NumberField F.K
+SymmetricPowerDeduction.instFactPrimeL,446,Fact,Fact,True,Fact ι.l.Prime
+AutomorphicRepresentationsGL.instNonemptyRp,694,Nonempty,Nonempty,True,Nonempty (AutomorphicComparison.Rp H)
+WeilDeligneTheory.WeilDeligneRep₂.instNonempty,1202,Nonempty,Nonempty,True,Nonempty (WeilDeligneRep₂ k P E n)
+WeilDeligneTheory.Pt.instNumberFieldSubtypeQbMemFldK,1294,NumberField,NumberField,True,NumberField x.k
+SymplecticTransfer.borelSpace_subgroup,1705,BorelSpace,BorelSpace,True,BorelSpace H
+SymplecticTransfer.infPl,1737,Infinite,Infinite,True,Infinite (Pl F)
+PadicHodge.instFactNotIsUnitPadicComplexIntegers₃Cast,1864,Fact,Fact,True,Fact ¬ IsUnit (p : PadicComplexIntegers₃ p)
+PadicHodge.instIsAdicCompletePadicComplexIntegers₃SpanSingletonSetCast,1866,IsAdicComplete,IsAdicComplete,True,IsAdicComplete (span {(p : PadicComplexIntegers₃ p)}) (PadicComplexIntegers₃ p)
+PadicHodge.instAwayAinfCastAinfP,1927,IsLocalization.Away,IsLocalization.Away,True,IsLocalization.Away (p : Ainf p) (AinfP p)
+PadicHodge.instIsLocalizationAcrisMuMonBcris,1952,IsLocalization,CategoryTheory.Functor.IsLocalization,True,IsLocalization (muMon p) (Bcris p)
+PadicHodge.instIsLocalizationBdRpDeRhamSubmonoidBdR,2052,IsLocalization,CategoryTheory.Functor.IsLocalization,True,IsLocalization (deRhamSubmonoid p) (BdR p)
+SymmetricPowerDeduction.GlobalParameters₂.instIsGaloisRatOm,2172,IsGalois,IsGalois,True,IsGalois ℚ Om
+PeriodRingTheory.instFactNotIsUnitAlgClosureIntegersCastOfIsFractionRingOfCharPResidueField,2744,Fact,Fact,True,Fact (¬ IsUnit (p : AlgClosureIntegers O K))
+FontaineMazurTheory.charP_residueField_padicInt,2766,CharP,CharP,True,CharP (IsLocalRing.ResidueField ℤ_[ℓ]) ℓ
+PeriodRingTheory.instCompleteSpaceCompletedAlgebraicClosure,2886,CompleteSpace,CompleteSpace,True,CompleteSpace (CompletedAlgebraicClosure O K)
+PeriodRingTheory.instCharZeroCompletedAlgebraicClosure,2894,CharZero,CharZero,True,CharZero (CompletedAlgebraicClosure O K)
+PeriodRingTheory.instIsUltrametricDistCompletedAlgebraicClosure,2896,IsUltrametricDist,IsUltrametricDist,True,IsUltrametricDist (CompletedAlgebraicClosure O K)
+PeriodRingTheory.instIsAlgClosedCompletedAlgebraicClosure,2898,IsAlgClosed,IsAlgClosed,True,IsAlgClosed (CompletedAlgebraicClosure O K)
+PeriodRingTheory.instIsActGalKAlgClosureIntegersCompletedAlgebraicClosure,2912,IsAct,PeriodRingTheory.IsAct,True,IsAct (GalK K) (AlgClosureIntegers O K) (CompletedAlgebraicClosure O K)
+PeriodRingTheory.instAwayWittVectorCastB0,3124,IsLocalization.Away,IsLocalization.Away,True,IsLocalization.Away (p : WittVector p S) (B0 p hv ρ)
+PeriodRingTheory.instIsDomainGaussNormCompletionRing,3151,IsDomain,IsDomain,True,IsDomain (GaussNormCompletionRing p hv ρ)
+FontaineMazurTheory.Local.Periods.instPerfectFieldResidueFieldPadicInt,3615,PerfectField,PerfectField,True,PerfectField (IsLocalRing.ResidueField ℤ_[ℓ])
+IntermediateField.isScalarTower_of_isScalarTower,3656,IsScalarTower,IsScalarTower,True,IsScalarTower k C L
+FontaineMazurTheory.Local.Parameters.AtEll.instAwayBmaxTwoPiIBcris,3732,IsLocalization.Away,IsLocalization.Away,True,IsLocalization.Away (twoPiI ℓ) (Bcris ℓ)
+FontaineMazurTheory.Local.Parameters.AtEll.instIsScalarTowerPadicBmaxBcris,3736,IsScalarTower,IsScalarTower,True,IsScalarTower ℚ_[ℓ] (Bmax ℓ) (Bcris ℓ)
+AutomorphicRepresentationsGL.instFactCharCusp,4514,Fact,Fact,True,Fact CharCusp
+PadicHodge.instIsDomainFl,5073,IsDomain,IsDomain,True,IsDomain (Fl p)
+PadicHodge.instCharPCfl,5078,CharP,CharP,True,CharP (Cfl p) p
+PadicHodge.instAwayAinfWithCoefficientsCastRP,5167,IsLocalization.Away,IsLocalization.Away,True,IsLocalization.Away (p : AinfWithCoefficients p A) (RP p A)
+PadicHodge.instAwayAmaxWithCoefficientsCastBmaxPlusWithCoefficients,5186,IsLocalization.Away,IsLocalization.Away,True,IsLocalization.Away (p : AmaxWithCoefficients p A) (BmaxPlusWithCoefficients p A)
+PadicHodge.G.instIsDomainBdRPlus,5519,IsDomain,IsDomain,True,IsDomain (BdRPlus p)
+PadicHodge.W.instAwayBmaxPlusWithCoefficientsTBBmaxInvertT,5679,IsLocalization.Away,IsLocalization.Away,True,IsLocalization.Away (tB p A) (BmaxInvertT p A)
+LocalHarmonicAnalysis.Lr.gB,5862,BorelSpace,BorelSpace,True,BorelSpace (G 𝕜 n)
+BaseChangeAndInduction.LocalBaseChange₃.instCharCusp,6181,Fact,Fact,True,Fact AutomorphicRepresentationsGL.CharCusp
+UnitarySimilitudeShimura.Over.instIsMaximalZbP,6410,IsMaximal,Ideal.IsMaximal,True,v.P.IsMaximal
+EtaleCohomologyTheory.instEtaleEh,6712,Etale,AlgebraicGeometry.Etale,True,Etale (eh V)
+EtaleCohomologyTheory.instPreservesFiniteLimitsEtaleBcE,6738,PreservesFiniteLimits,CategoryTheory.Limits.PreservesFiniteLimits,True,PreservesFiniteLimits (bcE f)
+EtaleCohomologyTheory.instIsContinuousEtaleBcESmallEtaleTopology,6740,IsContinuous,CategoryTheory.Functor.IsContinuous,True,(bcE f).IsContinuous Y.smallEtaleTopology X.smallEtaleTopology
+EtaleCohomologyTheory.shExt,6747,HasExt,CategoryTheory.HasExt,True,HasExt.{0} (Sh Λ X)
+EtaleCohomologyTheory.instIsRightAdjointSheafEtaleSmallEtaleTopologyModuleCatSheafPushforwardContinuousBcE,6751,IsRightAdjoint,CategoryTheory.Functor.IsRightAdjoint,True,((bcE f).sheafPushforwardContinuous (ModuleCat.{0} Λ) Y.smallEtaleTopology X.smallEtaleTopology).IsRightAdjoint
+EtaleCohomologyTheory.instAdditiveShPush,6758,Additive,CategoryTheory.Functor.Additive,True,(push Λ f).Additive
+EtaleCohomologyTheory.instLinearShPush,6760,Linear,CategoryTheory.Functor.Linear,True,(push Λ f).Linear Λ
+EtaleCohomologyTheory.instAdditiveShPb,6762,Additive,CategoryTheory.Functor.Additive,True,(pb Λ f).Additive
+EtaleCohomologyTheory.instLinearShPb,6764,Linear,CategoryTheory.Functor.Linear,True,(pb Λ f).Linear Λ
+EtaleCohomologyTheory.instPreservesFiniteColimitsShPb,6766,PreservesFiniteColimits,CategoryTheory.Limits.PreservesFiniteColimits,True,PreservesFiniteColimits (pb Λ f)
+EtaleCohomologyTheory.instPreservesFiniteLimitsShPb,6768,PreservesFiniteLimits,CategoryTheory.Limits.PreservesFiniteLimits,True,PreservesFiniteLimits (pb Λ f)
+EtaleCohomologyTheory.instIsContinuousEtaleEtMapSmallEtaleTopology,7018,IsContinuous,CategoryTheory.Functor.IsContinuous,True,(etMap u).IsContinuous U.smallEtaleTopology X.smallEtaleTopology
+EtaleCohomologyTheory.instIsRightAdjointSheafEtaleSmallEtaleTopologyModuleCatSheafPushforwardContinuousEtMap,7044,IsRightAdjoint,CategoryTheory.Functor.IsRightAdjoint,True,((etMap h).sheafPushforwardContinuous (ModuleCat.{0} Λ) U.smallEtaleTopology X.smallEtaleTopology).IsRightAdjoint
+EtaleCohomologyTheory.instPreservesFiniteLimitsShPush,7289,PreservesFiniteLimits,CategoryTheory.Limits.PreservesFiniteLimits,True,PreservesFiniteLimits (push Λ c)
+EtaleCohomologyTheory.instPreservesFiniteColimitsShRestrictScalarsSheaf,7324,PreservesFiniteColimits,CategoryTheory.Limits.PreservesFiniteColimits,True,PreservesFiniteColimits (restrictScalarsSheaf σ X)
+EtaleCohomologyTheory.instPreservesFiniteLimitsShRestrictScalarsSheaf,7326,PreservesFiniteLimits,CategoryTheory.Limits.PreservesFiniteLimits,True,PreservesFiniteLimits (restrictScalarsSheaf σ X)
+EtaleCohomologyTheory.instAdditiveShRestrictScalarsSheaf,7328,Additive,CategoryTheory.Functor.Additive,True,(restrictScalarsSheaf σ X).Additive
+EtaleCohomologyTheory.cst_isIso,7350,IsIso,CategoryTheory.Functor.IsIso,True,IsIso ((mateEquiv (cstAdj Λ' X) (cstAdj Λ X)).symm (sectionsRestrictScalarsSq σ X)).natTrans
+LocalCorrespondence.instNumberFieldF,8012,NumberField,NumberField,True,NumberField x.F
+ArtinAllFields.EF.MC.TupleDescent.DescentTheorem₂.topRing,9527,IsTopologicalRing,IsTopologicalRing,True,IsTopologicalRing (PadicAlgCl p)
+ArtinAllFields.EF.MC.TupleDescent.DescentTheorem₂.unifGroup,9529,IsUniformAddGroup,IsUniformAddGroup,True,IsUniformAddGroup (PadicAlgCl p)
+GaussianFoundations.Lin.Sub.instAddSubgroupClassForallM,10240,AddSubgroupClass,AddSubgroupClass,True,AddSubgroupClass (L.Sub ι) (ι → L.M)
+GaussianFoundations.instTopologicalLattice_gaussianModel,10365,TopologicalLattice,TopologicalLattice,True,TopologicalLattice α
+GaussianFoundations.instOrderClosedTopology_gaussianModel,10370,OrderClosedTopology,OrderClosedTopology,True,OrderClosedTopology α
+GaussianFoundations.Flow.instIsTopologicalGroupCarrier,10713,IsTopologicalGroup,IsTopologicalGroup,True,IsTopologicalGroup Z
+GaussianFoundations.Flow.instBorelSpaceCarrier,10759,BorelSpace,BorelSpace,True,BorelSpace Z
+GaussianFoundations.Flag.instIsFiniteMeasureRealLaw,11936,IsFiniteMeasure,MeasureTheory.IsFiniteMeasure,True,IsFiniteMeasure y.law
+GaussianFoundations.Flag.instIsFiniteMeasureProdRealJoint,11993,IsFiniteMeasure,MeasureTheory.IsFiniteMeasure,True,IsFiniteMeasure (joint y z)
+GaussianFoundations.Curve.instCountableInterFilterPointGeneric,12842,CountableInterFilter,CountableInterFilter,True,CountableInterFilter c.generic
+GaussianFoundations.Curve.instNeBotPointGeneric,12873,NeBot,Filter.NeBot,True,c.generic.NeBot
+GaussianFoundations.TestsBoundedBy.instChargedBitModelsWithSwapsExistOfFirstChargedBitModelsExist,14958,ChargedBitModelsWithSwapsExist,GaussianFoundations.ChargedBitModelsWithSwapsExist,True,ChargedBitModelsWithSwapsExist
+GaussianFoundations.Integers.instPrimeNumbers,15194,PrimeNumbers,GaussianFoundations.Integers.PrimeNumbers,True,PrimeNumbers
+GaussianFoundations.SlidingFunctions.instNumberFieldSubtypeQbarMemIntermediateFieldRatBot,15894,NumberField,NumberField,True,NumberField (⊥ : IntermediateField ℚ Qbar)
+GaussianFoundations.instRegularDivisors,16432,RegularDivisors,GaussianFoundations.RegularDivisors,True,RegularDivisors L
+GaussianFoundations.Curve.instPurePlaces,16470,PurePlaces,GaussianFoundations.PurePlaces,True,PurePlaces c
+GaussianFoundations.Fibres.inst,16494,Fibres,GaussianFoundations.Fibres,True,Fibres c
+GaussianFoundations.instFirstChargedBitModelsExist,16669,FirstChargedBitModelsExist,GaussianFoundations.FirstChargedBitModelsExist,True,FirstChargedBitModelsExist
+GaussianFoundations.Motives.instCompleteLoc,16917,Complete,GaussianFoundations.Complete,True,Complete (Loc v a)
+QuaternionForms.WeilGroup.borelSpace,18134,BorelSpace,BorelSpace,True,BorelSpace (WeilGroup p)
+GeneralLinearForms.Local.factPrime,18161,Fact,Fact,True,Fact (p : ℕ).Prime
+GeneralLinearForms.Local.compactInertia,18163,CompactSpace,CompactSpace,True,CompactSpace (WeilGroup.inertia p)
+GeneralLinearForms.Converse.factPrime,18396,Fact,Fact,True,Fact (p : ℕ).Prime
+GaussianVarieties.Fibre.instFactPrimeValNat_gaussianModel_2,18695,Fact,Fact,True,Fact p.1.Prime
+MainClauses.ArithmeticGeometry.Joint.unitaryIsGroup,25345,IsTopologicalGroup,IsTopologicalGroup,True,IsTopologicalGroup (Matrix.unitaryGroup (Fin n) ℂ)
+ShtukaTheory.instIsAlgClosureRatQbar,27606,IsAlgClosure,IsAlgClosure,True,IsAlgClosure ℚ Qbar
+ShtukaTheory.instBorelSpaceGalQ,27616,BorelSpace,BorelSpace,True,BorelSpace GalQ
+MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.instNormalAutRangeInn,30256,Normal,Normal,True,(inn (P := P)).range.Normal
+SectionsAndComplements.Close.FunctorialLifts.topologicalRingMatrix,32260,IsTopologicalRing,IsTopologicalRing,True,IsTopologicalRing (Matrix (Fin n) (Fin n) ℂ)
+MainClauses.AnabelianReciprocity.Tower.derived_normal,36161,Normal,Normal,True,(derived H k).Normal
+MainClauses.AnabelianReciprocity.Tower.ContinuousAut.instNormalInner,36505,Normal,Normal,True,(inner Δ).Normal
+MainClauses.AnabelianReciprocity.Tower.instNumberFieldSubtypeAlgebraicClosureMemIntermediateFieldFieldOf,36666,NumberField,NumberField,True,NumberField (fieldOf H)

@@ -35,9 +35,19 @@ Reading notes: 397 bare names in the statement layer resolve to a repository def
 |---|---|
 | `statement_map.csv`, `statement_map.md` | One row per headline: alphaXiv number and title, Lean name and line, what it restates, repo names in the statement, declarations reached, clauses under `IsLocalLanglandsData`, Mathlib names in the statement |
 | `headline_dependencies.csv` | Every (headline, declaration) pair, with kind and line in `Challenge.lean` |
-| `epsilon_values.csv` | The 52 `Classical.epsilon` definitions in the statement layer, with lines |
 | `questions.md` | The five questions with line references |
-| `mathlib_standins.md` | Where the repository defines its own version of a concept Mathlib already has (number fields, adeles, Galois groups, L-functions and more), with lines |
+| `local_langlands_guards.csv` | Per headline: clauses under `IsLocalLanglandsData`, and whether it reaches `LocalCorrespondence.LLC`, the one place existence is asserted |
+| `choice_definitions.csv` | All 104 statement-layer definitions built with a choice operator (52 `Classical.epsilon`, 49 `choose`, 3 others), with line and the expression |
+| `epsilon_values.csv` | The 52 `Classical.epsilon` definitions alone, with lines |
+| `name_shadowing.csv` | All 650 statement-layer uses of a name Mathlib also has: 397 where the repo definition hides Mathlib's, 253 where the type settles it |
+| `global_instances.csv` | The 83 global instances whose class and type come entirely from Mathlib or Lean, so they change how Mathlib objects behave (`glMeas` is one), with priority and whether the body is a `sorry` |
+| `erased_instances.csv` | The 42 instances erased by the 916 `attribute [-instance]` lines, with counts |
+| `notations.csv` | The 26 notations, with scope, expansion and the two declared with `hygiene false` |
+| `set_options.csv` | Every `set_option` in the file, with counts |
+| `claims_to_declarations.csv` | Every README claim and alphaXiv entry, with the declarations it maps to |
+| `sorry_instances.csv` | The 87 instances left as `sorry` for the solution, with class and whether it is Prop-valued |
+| `declaration_inventory.csv` | Commands in `Challenge.lean` by kind |
+| `mathlib_standins.csv`, `mathlib_standins.md` | Where the repository defines its own version of a concept Mathlib already has (number fields, adeles, Galois groups, L-functions and more), with lines |
 
 ## Source
 

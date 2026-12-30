@@ -1,0 +1,18 @@
+option,count
+maxSynthPendingDepth 1,309
+autoImplicit false,195
+autoImplicit true,115
+linter.unusedSectionVars false,36
+backward.isDefEq.respectTransparency false,21
+linter.unusedVariables false,14
+maxSynthPendingDepth 3,2
+synthInstance.maxHeartbeats 400000,2
+backward.isDefEq.respectTransparency.types false,2
+hygiene false,2
+linter.dupNamespace false,2
+maxHeartbeats 4000000,1
+linter.all false,1
+backward.defeqAttrib.useBackward true,1
+maxHeartbeats 1200000,1
+Elab.async false,1
+maxHeartbeats 200000,1

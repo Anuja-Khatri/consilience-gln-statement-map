@@ -1,0 +1,105 @@
+declaration,line,operator,context
+SymplecticTransfer.normalizedHaar,81,Classical.epsilon: predicate given,Classical.epsilon fun μ : Measure H => μ.IsHaarMeasure ∧ μ B = 1
+SymplecticTransfer.normalizedAddHaar,84,Classical.epsilon: predicate given,Classical.epsilon fun μ : Measure H => μ.IsAddHaarMeasure ∧ μ B = 1
+SymplecticTransfer.unif,184,Classical.epsilon: predicate given,Classical.epsilon fun x => ‖x.val‖ = (qv v)⁻¹
+SymplecticTransfer.Jn,293,Classical.epsilon: predicate given,"Classical.epsilon fun g => ∀ i j, g.val i j = if j = i.rev then 1 else 0"
+AutomorphicRepresentationsGL.Cusp.loc,696,Classical.epsilon: predicate given,Classical.epsilon (π.IsLoc v)
+AutomorphicRepresentationsGL.Cusp.cj,729,choose: specified by its argument,"if h : ∃ π', IsConj σ π' π then h.choose else π"
+AutomorphicRepresentationsGL.Cusp.parR,838,Classical.epsilon: predicate given,Classical.epsilon (HasRealParameter (jR w) π.1)
+AutomorphicRepresentationsGL.Cusp.parC,841,Classical.epsilon: predicate given,Classical.epsilon (HasComplexParameter (jC w) π.1)
+AutomorphicRepresentationsGL.centralCharacterNegOne,906,Classical.epsilon: predicate given,Classical.epsilon fun c : ℂ => ρ.π (GeneralLinearGroup.scalar ι (-1)) = c • 1
+AutomorphicRepresentationsGL.toGL,924,Classical.epsilon: predicate given,Classical.epsilon fun g => g.val = M
+WeilDeligneTheory.deg,1129,Classical.epsilon: predicate given,Classical.epsilon (IsDeg k P g)
+WeilDeligneTheory.Phi,1131,Classical.epsilon: predicate given,(Classical.epsilon (IsFrob k P))⁻¹
+WeilDeligneTheory.boundedConstituents,1178,Classical.epsilon: predicate given,Classical.epsilon fun M => (M.map fun a => a.1).sum = θ
+WeilDeligneTheory.dec,1181,Classical.epsilon: predicate given,Classical.epsilon fun M => (M.map fun a => a.1.1 * nrm k P a.2).sum = θ
+WeilDeligneTheory.wd,1261,Classical.epsilon: predicate given,Classical.epsilon (IsAttachedWeilDeligne k P r)
+WeilDeligneTheory.Pt.nm,1311,choose: specified by its argument,"if h : ∃ f, IsExt x y f then (letI := h.choose.toAlgebra; Algebra.norm x.K b) else 0"
+WeilDeligneTheory.Pt.tr,1314,choose: specified by its argument,"if h : ∃ f, IsExt x y f then (letI := h.choose.toAlgebra; Algebra.trace x.K y.K b) else 0"
+WeilDeligneTheory.localArtinMap₂,1334,Classical.epsilon: predicate given,Classical.epsilon (IsPhiL x)
+WeilDeligneTheory.weilReciprocityMap,1336,Classical.epsilon: predicate given,"Classical.epsilon fun r => ∀ (w : x.W) (g : x.D), (g : G) = w → localArtinMap₂ x (r w) = (toAb g)⁻¹"
+WeilDeligneTheory.tate,1349,Classical.epsilon: predicate given,if cond x χ = 0 then ((χ (Classical.epsilon fun π : x.Kˣ => x.Unif π) : ℂ) * x.q) ^ nPsi x ψ * (dx.real x.O : ℝ) else ∫ y in {y : x.K | Value
+WeilDeligneTheory.deligneEpsilon,1374,Classical.epsilon: predicate given,Classical.epsilon IsEps
+WeilDeligneTheory.psi,1380,Classical.epsilon: predicate given,Classical.epsilon (IsStd x)
+WeilDeligneTheory.sd,1382,Classical.epsilon: predicate given,Classical.epsilon fun dx => dx.IsAddHaarMeasure ∧ dx.real x.O = (x.q : ℝ) ^ (-(nPsi x ψ : ℝ) / 2)
+WeilDeligneTheory.globalArtinMap₂,1428,Classical.epsilon: predicate given,Classical.epsilon (IsPhiG k)
+WeilDeligneTheory.hecke,1430,Classical.epsilon: predicate given,"Classical.epsilon fun μ => ∀ (a : IdeleGroup₄ k) (g : Gal k), globalArtinMap₂ k a = toAb g → μ a = (χ g)⁻¹"
+WeilDeligneTheory.mv,1490,Classical.epsilon: predicate given,Classical.epsilon fun s => s ∈ Gal x.k ∧ y.P = s • x.P
+WeilDeligneTheory.ptV,1516,choose: specified by its argument,"⟨k, inferInstance, v, (exists_over k v).choose, (exists_over k v).choose_spec.1, (exists_over k v).choose_spec.2⟩"
+AutomorphicRepresentationsGL.rec',1597,Classical.epsilon: predicate given,Classical.epsilon IsRecs
+AutomorphicRepresentationsGL.Hecke.loc,1640,Classical.epsilon: predicate given,"Classical.epsilon fun c => ∀ x, c x = χ.χ (localIdeleEmbedding₂ v x)"
+PadicHodge.logT,2024,Classical.epsilon: predicate given,Classical.epsilon (IsLog e)
+PadicHodge.pb,2027,Classical.epsilon: predicate given,Classical.epsilon fun x => x.untilt = p
+PadicHodge.kummerCocycle₃,2029,Classical.epsilon: predicate given,Classical.epsilon fun e => σF g (pb p) = e * pb p
+PeriodRingTheory.deRhamPlusAction,2961,choose: specified by its argument,(exists_deRhamPlusAction p R G).choose
+PeriodRingTheory.fr,3168,choose: specified by its argument,(exists_fr p hv ρ).choose
+PeriodRingTheory.jB,3211,choose: specified by its argument,(exists_toDeRham p R C).choose
+PeriodRingTheory.padicToTiltCompletion,3224,choose: specified by its argument,(exists_padicToTiltCompletion p R C).choose
+PeriodRingTheory.tB,3280,choose: specified by its argument,(exists_cyclotomicPeriod_associated p R C).choose
+PeriodRingTheory.kummerCocycle₄,3328,choose: specified by its argument,(exists_smul_eq_mul_tilt ϖ g).choose
+PeriodRingTheory.pFlat₂,3535,choose: specified by its argument,(exists_pFlat₂ p O K).choose
+PeriodRingTheory.per,3552,choose: specified by its argument,(pFlat₂ p O K) g) u := (exists_pFlat₂ p O K).choose_spec.choose φ_a := fr_smul j_a := toDeRham_smul₂ φ_τ g := eig_one.1 (eigenvector_teichmullerLog (norm_sha
+FontaineMazurTheory.Local.Periods.twoPiI,3634,choose: specified by its argument,ℓ ^ (exists_twoPiI ℓ).choose * tB ℓ (PadicAlgClosureIntegers₄ ℓ) (PadicComplexCompletion ℓ)
+LocalHarmonicAnalysis.LinkedSegments.supp,4936,choose: specified by its argument,"x), (∀ c ∈ M, Cu c) ∧ ClassSubquotientOfProduct φ M then (h.choose : Multiset (Cl x)) else 0"
+PadicHodge.iota,5276,choose: specified by its argument,"if h : ∃ ι, IsIota p A ι then h.choose else 0"
+PadicHodge.ep,5296,Classical.epsilon: predicate given,Classical.epsilon fun e => (e ^ p).untilt = 1 ∧ e.untilt ≠ 1
+PadicHodge.algClosureToBdRPlus,5327,choose: specified by its argument,"if h : ∃ f, IsAlg f then h.choose else 0"
+PadicHodge.io,5552,choose: specified by its argument,(ex_iota hA).choose
+PadicHodge.G.fD,5613,choose: specified by its argument,ex_alg.choose
+PadicHodge.W.tD,5797,choose: specified by its argument,(ex_t (p := p) max drs).choose
+LocalHarmonicAnalysis.Lr.dI,5871,choose: specified by its argument,‖(iwasawa_decomposition₂ g).choose.val a a‖
+AutomorphicTensorProduct.below,6003,Classical.epsilon: predicate given,"Classical.epsilon fun v => ∀ x : 𝓞 k, x ∈ v.asIdeal ↔ RingOfIntegers.mapRingHom f x ∈ w.asIdeal"
+AutomorphicTensorProduct.sat,6036,Classical.epsilon: predicate given,"Classical.epsilon fun t => ∃ α, HeckeM ρ α ∧ t = ms α"
+BaseChangeAndInduction.QuadraticCharacterInduction.iL,6123,choose: specified by its argument,(exists_completion_hom_of_mem_plOv (mem_under (K := K) w)).choose
+BaseChangeAndInduction.QuadraticCharacterInduction.iI,6142,choose: specified by its argument,"MonoidHom.mk' (fun x => (exists_ideleInclusion K x).choose) fun x y => idele_ext_embeddingComponent (fun σ => by rw [embeddingComponent_mul, (exists_ideleIn"
+EtaleCohomologyTheory.trSh,7283,choose: specified by its argument,"if h : ∃ τ, IsTrSh c M τ then h.choose else 0"
+GeneralLinearForms.RankinSelbergDefinitions.psi,7941,choose: specified by its argument,(x - algebraMap k _ ξ) then ee (pinf (x - algebraMap k _ h.choose)) else 1
+GaussianFoundations.Flag.law,11934,choose: specified by its argument,y.exists_law.choose
+GaussianFoundations.Flag.joint,11948,Classical.epsilon: predicate given,Classical.epsilon (IsJoint y z)
+GaussianFoundations.Lin.Map.graph,12533,choose: specified by its argument,f.exists_graph.choose
+GaussianFoundations.Curve.Point.offset,12826,choose: specified by its argument,"if h : ∃ s, y.Pure v s then h.choose else 1"
+GaussianFoundations.Curve.generic,12835,choose: specified by its argument,"om → y ∈ s} (fun S n h => by have := n.to_subtype choose P a n h using fun s : S => h s.2 exact ⟨⨆ s, P s, iSup_le a, Class.isCountable_iSup n, fun y l"
+GaussianFoundations.Sections.van,12906,choose: specified by its argument,(I n)) ∧ TendsTo I J then limUnder atTop fun n => (σ.Γ k (h.choose n)).reindex (.prodPUnit _) else ⊤
+GaussianFoundations.Curve.Div.of,13004,choose: specified by its argument,": ∃ D : c.Div, ∀ᶠ y in c.generic, D y =ᵐ[volume] J y then h.choose else 0"
+GaussianFoundations.Curve.drift,13389,Classical.epsilon: predicate given,"Classical.epsilon fun d => ∀ᶠ y : c.Point in c.generic, ∀ v, 0 < y.unit v → Graphs.excessAtDepth X (y (c.tr (y.offs"
+GaussianFoundations.Ideles.uniformiser,13835,choose: specified by its argument,v.intValuation_exists_uniformizer.choose
+GaussianFoundations.Motives.Charts.flag,14412,Classical.epsilon: predicate given,"@Classical.epsilon _ ⟨0⟩ fun z => ∃ (γ : Gate I (Fin ℓ)) (T : Finset I), (∀ x y, k x = k y ↔ EqOn (γ.1 x) (γ.1 y)"
+Maass.Chart.kernel,14534,choose: specified by its argument,"if h : ∃ p : ι i × ι i, R.Links p.1 p.2 x y then a i h.choose.1 h.choose.2 else 0"
+Maass.Chart.kernel,14534,choose: specified by its argument,"∃ p : ι i × ι i, R.Links p.1 p.2 x y then a i h.choose.1 h.choose.2 else 0"
+GaussianFoundations.TestsBoundedBy.move,14940,choose: specified by its argument,(exists_move e).choose
+GeneralLinearForms.Local.lr,16061,choose: specified by its argument,"fun v => if h : ∃ β, IsLr γ v β then h.choose else 0"
+GaussianFoundations.Curve.κ,16978,Classical.epsilon: predicate given,"Classical.epsilon fun κ => Measurable κ ∧ (∀ v, Zeros.RadonOn {1}ᶜ (κ v)) ∧ ∀ᵐ v, c.IsLocal v (κ v)"
+GaussianFoundations.Motives.frac,17314,choose: specified by its argument,(Arithmetic.exists_frac ℓ).choose
+GaussianFoundations.Motives.average,17343,Classical.epsilon: predicate given,"Classical.epsilon fun Y => ∀ t, Bdl (Y t) ∧ ∀ X, Bdl X → markedDeg D w s m X - s * t * rk X ≤ markedDeg D w s m (Y t)"
+FiniteCoverTheory.Flags.flagImage₂,18294,choose: specified by its argument,"if h : ∃ g : Flag.Map L M, ⇑g = f then y.map h.choose else 0"
+MainClauses.IntegralRep.Rep.localPolynomial,18531,Classical.epsilon: predicate given,Classical.epsilon (ρ.IsLocalPolynomial v)
+GaussianFoundations.Points.coord,18738,.some: no specification in the term,".zero => ![0, 0, 1, 0] | .some x y _ => ![1, x, x ^ 2, y]"
+GeneralLinearForms.MainStatements₂.standardAdelicAdditiveCharacter,19728,choose: specified by its argument,AdeleRing.ringEquiv_mixedSpace K (x - algebraMap K (Ad K) h.choose).1)) else 1
+GeneralLinearForms.MainStatements₂.CuspidalRep.roots,19793,Classical.epsilon: predicate given,"Classical.epsilon fun β => ∀ c : π.Component v, IsLFactor β c.coefficients"
+GeneralLinearForms.MainStatements₂.CuspidalRep.rootNumber,19797,Classical.epsilon: predicate given,"Classical.epsilon fun w => ∀ c : π.Component v, IsEpsilon (π.roots v) (π.conductor v) w c.coefficients"
+GeneralLinearForms.MainStatements₂.CuspidalRep.exponents,19799,Classical.epsilon: predicate given,"Classical.epsilon fun l => ∃ φ ∈ π.forms, RamanujanSelberg.HasInfinitesimalCharacter τ φ l"
+GeneralLinearForms.MainStatements₂.ofRoots,19859,Classical.epsilon: predicate given,Classical.epsilon fun P : Isobaric K => P.roots =ᶠ[cofinite] a
+GeneralLinearForms.MainStatements₂.mean,20092,Classical.epsilon: predicate given,"letI : MeasurableSpace J := borel J ∫ τ : J, F τ ∂Classical.epsilon fun ν : Measure J => ν.IsMulLeftInvariant ∧ IsProbabilityMeasure ν"
+MainClauses.ArithmeticGeometry.poles,21812,choose: specified by its argument,"fun π => if h : ∃ τ : ℝ, π = normPower k (-(τ * I)) then {h.choose} else 0"
+MainClauses.ArithmeticGeometry.Eigen.Hecke,22867,choose: specified by its argument,anSelberg.blockScalarDiagonal i ϖ) φ g = c * φ g) → ‖c‖ ≤ n.choose i * √(q v) ^ (i * (n - i))
+MainClauses.ArithmeticGeometry.Growth.allPoles,24050,choose: specified by its argument,".bind fun π => if h : ∃ z : ℂ, π = normPower k (-z) then {h.choose} else 0"
+MainClauses.ArithmeticGeometry.FunctorialOperations.Examples,24602,choose: specified by its argument,med n (n.multichoose k) k (IsSymmetricPower k) ∧ Named n (n.choose k) k (IsExteriorPower k) ∧ Named n (n * n - 1) 0 IsAdjoint
+MainClauses.ArithmeticGeometry.Chow.primeTrace,25709,Classical.epsilon: predicate given,Classical.epsilon (IsTrace z)
+MainClauses.ArithmeticGeometry.Chow.gysin,25721,Classical.epsilon: predicate given,Classical.epsilon (IsGysin d f b)
+MainClauses.ArithmeticGeometry.Chow.oneInt,25801,Classical.epsilon: predicate given,"Classical.epsilon fun x => ∀ n, level x n = DerivedArrowOver.id _"
+MainClauses.ArithmeticGeometry.Chow.integral,25932,Classical.epsilon: predicate given,"Classical.epsilon fun t => ∀ x, trace ℓ d z x = t x • prod d fun _ => h.h d"
+MainClauses.ArithmeticGeometry.Chow.push,25938,Classical.epsilon: predicate given,Classical.epsilon (IsPush h e d y b)
+MainClauses.ArithmeticGeometry.ProperChow.trace,26150,Classical.epsilon: predicate given,Classical.epsilon (IsTrace z)
+MainClauses.ArithmeticGeometry.ProperChow.gysin,26156,Classical.epsilon: predicate given,Classical.epsilon (IsGysin d f b)
+MainClauses.ArithmeticGeometry.ProperChow.integral,26160,Classical.epsilon: predicate given,"Classical.epsilon fun t => ∀ x, trace ℓ d z x = t x • prod d fun _ => h.h d"
+MainClauses.ArithmeticGeometry.ProperChow.push,26166,Classical.epsilon: predicate given,Classical.epsilon (IsPush h e d y b)
+MainClauses.ArithmeticGeometry.Mixed.subPull,26507,choose: specified by its argument,≫ (subι Λ V).app _ = (pb Λ γ).map ((subι Λ U).app F) then h.choose else 0
+MainClauses.ArithmeticGeometry.Ring.logPFlatDivP,26990,choose: specified by its argument,(Z.ex_ell (p := p)).choose
+ShtukaTheory.AlgebraicPrime.base,27630,choose: specified by its argument,(exists_over p).choose
+ShtukaTheory.AlgebraicPrime.frob,27636,Classical.epsilon: predicate given,Classical.epsilon v.IsFrob
+ShtukaTheory.Spaces.along,28075,choose: specified by its argument,"X × (X' ⧸ j.range) ≃+ X', ∀ x, e (x, 0) = j x then S.move h.choose.toEquiv (flagImage₂ (S.inl _) y) else 0"
+ShtukaTheory.ModelOverPrimes.natOf,28784,choose: specified by its argument,exists_label.choose
+ShtukaTheory.ModelOverPrimes.Zones.pri,28819,choose: specified by its argument,": AlgebraicPrime, u.p = natOf ω.1 ∧ Z.Selects ω.2 u then h.choose else AlgebraicPrime.base (natOf ω.1)"
+ShtukaTheory.ModelOverPrimes.av,28988,choose: specified by its argument,en (GaussianFoundations.Motives.average D (unitLoads h.supp.choose) 1 fun ω => (m ω)) else 0
+Cover.Compl,29052,.some: no specification in the term,(nonempty_completes v).some.L
+Cover.Compl.of,29060,.some: no specification in the term,(nonempty_completes v).some.of

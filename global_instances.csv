@@ -1,0 +1,84 @@
+instance,line,provides,priority,body_is_sorry,in_statement_layer
+SymplecticTransfer.glMeas,78,MeasurableSpace (GL ι A),priority (priority := high),False,False
+SymmetricPowerDeduction.instNumberFieldSubtypeOmMemIntermediateFieldRatK,412,NumberField F.K,,True,False
+SymmetricPowerDeduction.instFactPrimeL,446,Fact ι.l.Prime,,True,False
+WeilDeligneTheory.Pt.instNumberFieldSubtypeQbMemFldK,1294,NumberField x.k,,True,False
+WeilDeligneTheory.Pt.instMeasurableSpaceK,1304,MeasurableSpace x.K,,False,False
+SymplecticTransfer.borelSpace_subgroup,1705,BorelSpace H,,True,False
+FontaineMazurTheory.charP_residueField_padicInt,2766,CharP (IsLocalRing.ResidueField ℤ_[ℓ]) ℓ,,True,False
+PeriodRingTheory.instMulSemiringActionPreTilt,2940,MulSemiringAction G (PreTilt R p),,False,False
+PeriodRingTheory.instMulSemiringActionBB,3232,MulSemiringAction G B,,False,False
+FontaineMazurTheory.Local.Periods.instPerfectFieldResidueFieldPadicInt,3615,PerfectField (IsLocalRing.ResidueField ℤ_[ℓ]),,True,False
+IntermediateField.isScalarTower_of_isScalarTower,3656,IsScalarTower k C L,,True,False
+RamanujanSelberg.instMeasurableSpaceSubtypeGeneralLinearGroupFinMemSubgroupKerUnitsDetOfTopologicalSpace,4029,MeasurableSpace (GeneralLinearGroup.det : GL (Fin n) k →* kˣ).ker,,False,False
+UnitarySimilitudeShimura.Over.instIsMaximalZbP,6410,v.P.IsMaximal,,True,False
+EtaleCohomologyTheory.instPreservesFiniteLimitsComp,6874,PreservesFiniteLimits (F ⋙ G),,False,False
+EtaleCohomologyTheory.instPreservesFiniteColimitsComp,6876,PreservesFiniteColimits (F ⋙ G),,False,False
+IsDedekindDomain.HeightOneSpectrum.instValuedAdicCompletionWithZeroMultiplicativeInt,7226,Valued (v.adicCompletion K) ℤᵐ⁰,,False,False
+IsDedekindDomain.HeightOneSpectrum.instFieldAdicCompletion,7228,Field (v.adicCompletion K),,False,False
+IsDedekindDomain.HeightOneSpectrum.instCommRingAdicCompletion,7230,CommRing (v.adicCompletion K),,False,False
+IsDedekindDomain.HeightOneSpectrum.instCommSemiringAdicCompletion,7232,CommSemiring (v.adicCompletion K),,False,False
+IsDedekindDomain.HeightOneSpectrum.instSemiringAdicCompletion,7234,Semiring (v.adicCompletion K),,False,False
+LocalCorrespondence.instFieldF,8010,Field x.F,,False,False
+LocalCorrespondence.instNumberFieldF,8012,NumberField x.F,,True,False
+LocalCorrespondence.LF.instMeasurableSpaceK,8028,MeasurableSpace x.K,,False,False
+LocalCorrespondence.instAddCommGroupV,8136,AddCommGroup σ.V,,False,False
+LocalCorrespondence.instModuleComplexV,8138,Module ℂ σ.V,,False,False
+TotallyRealModularity.FontaineLaffaille.h.instNeZeroNat_functoriality,9432,NeZero p,,False,False
+ArtinAllFields.EF.MC.TupleDescent.DescentTheorem₂.topRing,9527,IsTopologicalRing (PadicAlgCl p),priority (priority := high),True,False
+ArtinAllFields.EF.MC.TupleDescent.DescentTheorem₂.unifGroup,9529,IsUniformAddGroup (PadicAlgCl p),priority (priority := high),True,False
+GaussianFoundations.Lin.Sub.instSetLikeForallM,10234,SetLike (L.Sub ι) (ι → L.M),,False,False
+GaussianFoundations.Lin.Sub.instPartialOrder,10238,PartialOrder (L.Sub ι),,False,False
+GaussianFoundations.Lin.Sub.instAddSubgroupClassForallM,10240,AddSubgroupClass (L.Sub ι) (ι → L.M),,True,False
+GaussianFoundations.Lin.Sub.instLattice,10257,Lattice (L.Sub ι),,False,False
+GaussianFoundations.Lin.Sub.instBoundedOrder,10267,BoundedOrder (L.Sub ι),,False,False
+GaussianFoundations.RankLattice.metric,10357,MetricSpace α,priority (priority := 50),False,False
+GaussianFoundations.instTopologicalLattice_gaussianModel,10365,TopologicalLattice α,priority (priority := 50),True,False
+GaussianFoundations.instOrderClosedTopology_gaussianModel,10370,OrderClosedTopology α,priority (priority := 50),True,False
+GaussianFoundations.instLatticeSubtypeForallPRealMemSubmoduleGroup,10597,Lattice 𝒟.group,,False,False
+GaussianFoundations.Flow.instIsTopologicalGroupCarrier,10713,IsTopologicalGroup Z,,True,False
+GaussianFoundations.Flow.instMeasurableSpaceCarrier,10757,MeasurableSpace Z,,False,False
+GaussianFoundations.Flow.instBorelSpaceCarrier,10759,BorelSpace Z,,True,False
+GaussianFoundations.Flow.instMeasureSpaceCarrier,10761,MeasureSpace Z,,False,False
+GaussianFoundations.Sheaf.instSMulSheafUnit,10949,SMul (L.Sheaf Unit) (L.Sheaf ι),,False,False
+GaussianFoundations.Sheaf.instMulSheafUnit,10951,Mul (L.Sheaf Unit),,False,False
+GaussianFoundations.Places.instMeasureSpacePlace,11045,MeasureSpace L.Place,,False,False
+GaussianFoundations.Integers.instMeasurableSpacePrimes,11791,MeasurableSpace Nat.Primes,,False,False
+GaussianFoundations.Flag.instIsFiniteMeasureRealLaw,11936,IsFiniteMeasure y.law,,True,False
+GaussianFoundations.Lin.Map.instFunLikeForallM,12529,FunLike (L.Map ι κ) (ι → L.M) (κ → L.M),,False,False
+GaussianFoundations.Lin.Map.instAddMonoidHomClassForallM,12537,AddMonoidHomClass (L.Map ι κ) (ι → L.M) (κ → L.M),,False,False
+GaussianFoundations.Lin.Map.instZero,12562,Zero (L.Map ι κ),,False,False
+GaussianFoundations.Lin.Map.instAdd,12564,Add (L.Map ι κ),,False,False
+GaussianFoundations.Lin.Map.instSub,12566,_root_.Sub (L.Map ι κ),,False,False
+GaussianFoundations.Lin.Map.instNeg,12568,Neg (L.Map ι κ),,False,False
+GaussianFoundations.Lin.Map.instSMulNat,12570,SMul ℕ (L.Map ι κ),,False,False
+GaussianFoundations.Lin.Map.instSMulInt,12572,SMul ℤ (L.Map ι κ),,False,False
+GaussianFoundations.Lin.Map.instAddCommGroup,12574,AddCommGroup (L.Map ι κ),,False,False
+GaussianFoundations.Lin.Map.instRing,12577,Ring (L.Map ι ι),,False,False
+GaussianFoundations.Curve.Point.instCoeFunForallForallFiniteForallSub,12807,"CoeFun c.Point fun _ => ∀ {ι : Type} [Finite ι], L.Sub ι → L.Sub ι",,False,False
+GaussianFoundations.Curve.Point.instSMulCarrier,12815,SMul Z c.Point,,False,False
+GaussianFoundations.Curve.instCountableInterFilterPointGeneric,12842,CountableInterFilter c.generic,,True,False
+GaussianFoundations.Curve.instNeBotPointGeneric,12873,c.generic.NeBot,,True,False
+GaussianFoundations.Curve.Div.instLattice,12984,Lattice c.Div,,False,False
+GaussianFoundations.Curve.Div.instAddCommMonoid,12986,AddCommMonoid c.Div,,False,False
+GaussianFoundations.Curve.Div.instMetricSpace,12988,MetricSpace c.Div,,False,False
+GaussianFoundations.Curve.Div.instCoeFunForallPointForallPlaceReal,12992,CoeFun c.Div fun _ => c.Point → L.Place → ℝ,,False,False
+Maass.completeLatticeSub,14475,CompleteLattice (L.Sub ι),,False,False
+GeneralLinearForms.GodementJacquet.instMeasurableSpaceAdicCompletionRingOfIntegers,15483,MeasurableSpace (v.adicCompletion k),,False,False
+GaussianFoundations.SlidingFunctions.instNumberFieldSubtypeQbarMemIntermediateFieldRatBot,15894,NumberField (⊥ : IntermediateField ℚ Qbar),,True,False
+QuaternionForms.Local.Fields.action,18112,MulSemiringAction 𝕎 𝕂,,False,False
+QuaternionForms.Local.Fields.smul,18114,SMul 𝕎 𝕂,priority (priority := high),False,False
+GeneralLinearForms.Local.factPrime,18161,Fact (p : ℕ).Prime,,True,False
+GeneralLinearForms.Converse.factPrime,18396,Fact (p : ℕ).Prime,,True,False
+GaussianVarieties.Fibre.instFactPrimeValNat_gaussianModel_2,18695,Fact p.1.Prime,,True,False
+GeneralLinearForms.MainStatements₂.Weil2.Datum.instTopologicalSpaceSubtypeProdGaloisFormWMemSubgroupWeilForm,21510,TopologicalSpace (D.weilForm F i),,False,False
+MainClauses.ArithmeticGeometry.Joint.unitaryIsGroup,25345,IsTopologicalGroup (Matrix.unitaryGroup (Fin n) ℂ),priority (priority := high),True,False
+MainClauses.ArithmeticGeometry.Chow.Variety.instAddCommGroupCoh,26266,AddCommGroup (X.Coh v),,False,False
+MainClauses.ArithmeticGeometry.Chow.Variety.instModulePadicAlgClℓCoh,26268,Module (PadicAlgCl v.ℓ) (X.Coh v),,False,False
+MainClauses.ArithmeticGeometry.ProperChow.instAddCommGroupCoh,26333,AddCommGroup (X.Coh v),,False,False
+MainClauses.ArithmeticGeometry.ProperChow.instModulePadicAlgClℓCoh,26335,Module (PadicAlgCl v.ℓ) (X.Coh v),,False,False
+ShtukaTheory.Fibre.instAddCommGroupE,28414,AddCommGroup (φ.E X),,False,False
+ShtukaTheory.Model.Shares.instCompleteLatticeLat,29149,CompleteLattice s.Lat,,False,False
+GrothendieckKatz.Construction.instDecidableEqIndex,35917,DecidableEq (c.Index n),priority (priority := low),False,False
+ArthurParameters.Chevalley.instMeasurableSpaceSpace,37349,MeasurableSpace (G.Space E),priority (priority := high),False,False
+ArthurParameters.Split.instMeasurableSpaceSpace,37450,MeasurableSpace (G.Space E),priority (priority := high),False,False
