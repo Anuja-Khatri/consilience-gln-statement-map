@@ -8,7 +8,7 @@ This repository maps, for each of the 29 headline theorems, the repository-defin
 
 - The 29 headlines rest on 3,416 declarations defined in `Challenge.lean` (of 5,202 non-headline declarations there). Per headline: 5 to 1,361.
 - Five headlines restate others: they are the five `type_of%` conjunctions (`ramanujan`, `riemannForMotives`, `automorphyOfMotives`, `grandRiemann`, `eigenvalueOneQuarter`).
-- Five questions for the author and for experts, listed below.
+- Five questions, listed below with their answers. They were worked out in issue #235 with itzikgolo and mathadoor-labs, and from the repository's own proof files.
 
 ## What held up
 
@@ -21,13 +21,17 @@ This repository maps, for each of the 29 headline theorems, the repository-defin
 
 ## Questions
 
-1. `hasse_weil_smooth_proper`: the automorphic clause ranges over smooth projective varieties (`IsVariety`, line 9620); the smooth proper case enters through `Proper.GoodReduction` (line 26765) with Betti numbers and an L-function outside bad places. Is automorphy meant for smooth proper varieties that are not projective?
-2. `LocalCorrespondence.IsLocalLanglandsData` guards 15 clauses in 12 headlines; existence of such data is asserted only in `LocalCorrespondence.LLC`, a clause of `words`. The other 11 guarded headlines are non-vacuous only together with `words`.
-3. 52 statement-layer definitions are `Classical.epsilon` values; for which is a witness guaranteed at every use? (One, `toGL`, is already known not to be: issue #137.)
-4. A global, high-priority instance (`SymplecticTransfer.glMeas`, line 78) makes `borel` the measurable structure on every `GL ι A`, replacing Mathlib's default. Intended everywhere, including over the adeles?
-5. `Cover.Compl` (line 29052) is an arbitrary element of a nonempty type; do the statements using it depend only on what its fields fix?
+1. Does `hasse_weil_smooth_proper` cover varieties that are not projective? Yes, through `Proper.GoodReduction` (line 26765, field `automorphic` at line 26688) and `Complete.GoodReduction` (line 26872). Only the clauses `Field.HasseWeilSerre` and `Projector.Result` are restricted to projective varieties.
+2. Where does existence of local Langlands data live? `LocalCorrespondence.IsLocalLanglandsData` guards 15 clauses written directly in 12 theorem statements, and existence is asserted only in `LocalCorrespondence.LLC`, a clause of `words`. Only `galois_to_automorphic` sits entirely under the guard, so it is the one to cite together with `words`.
+3. Do the 55 definitions built on `Classical.epsilon` have a witness where they are used? mathadoor-labs went through all 55 and left four that `Challenge.lean` alone does not settle: `average`, `oneInt`, `frob` and `frame`. The repository proves what is needed for each of them. File and line are in `questions.md`.
+4. Does `SymplecticTransfer.glMeas` (line 78), which replaces Mathlib's measurable structure on `GL ι A` with `borel`, change anything? No. The two agree over local fields and over the adeles.
+5. Does the arbitrary completion in `Cover.Compl` (line 29052) matter? No. It is unique up to a rank-preserving order isomorphism (itzikgolo, issue #235), and its only headline use (`red_eq`, line 29260) does not see the difference.
 
-Reading notes: 397 bare names in the statement layer resolve to a repository definition that hides a Mathlib root name of the same spelling; 916 `attribute [-instance]` lines change which instances each section sees; two notations are declared with `hygiene false`.
+Reading notes: `Challenge.lean` has 0 comments and 0 docstrings in 37,779 lines, so the names are the only description of what each definition means; 397 uses of a bare name in the statement layer resolve to a repository definition that hides a Mathlib root name of the same spelling; 916 `attribute [-instance]` lines change which instances each section sees; two notations are declared with `hygiene false`, used only at lines 18112 and 18114, where they mean what is intended.
+
+## Limits of this map
+
+The map is a reading of the text. It follows names, so it misses some uses through dot notation, for example `ShtukaTheory.complete` and `ShtukaTheory.GalRep.frame`, and it does not follow type class instances. Treat every count of declarations reached as approximate. The compiled cones in issues #179 and #236 are the source for exact counts.
 
 ## Files
 
@@ -35,8 +39,8 @@ Reading notes: 397 bare names in the statement layer resolve to a repository def
 |---|---|
 | `statement_map.csv`, `statement_map.md` | One row per headline: alphaXiv number and title, Lean name and line, what it restates, repo names in the statement, declarations reached, clauses under `IsLocalLanglandsData`, Mathlib names in the statement |
 | `headline_dependencies.csv` | Every (headline, declaration) pair, with kind and line in `Challenge.lean` |
-| `questions.md` | The five questions with line references |
-| `local_langlands_guards.csv` | Per headline: clauses under `IsLocalLanglandsData`, and whether it reaches `LocalCorrespondence.LLC`, the one place existence is asserted |
+| `questions.md` | The five questions with line references, and the answer to each |
+| `local_langlands_guards.csv` | Per headline: clauses under `IsLocalLanglandsData` written in the theorem statement (guards inside definitions, such as `Complete.Result`, are not counted), and whether it reaches `LocalCorrespondence.LLC`, the one place existence is asserted |
 | `choice_definitions.csv` | All 104 statement-layer definitions built with a choice operator (52 `Classical.epsilon`, 49 `choose`, 3 others), with line and the expression |
 | `epsilon_values.csv` | The 52 `Classical.epsilon` definitions alone, with lines |
 | `name_shadowing.csv` | All 650 statement-layer uses of a name Mathlib also has: 397 where the repo definition hides Mathlib's, 253 where the type settles it |
@@ -55,6 +59,6 @@ constantterm/gln at commit `9924a353b78b2920c20fdf585ae0e302d6206451`; `Challeng
 
 ## Credit
 
-Andrew V. Sutherland's checks (math.mit.edu/~drew/gln); issue #179 (LostInIntrospection); mathadoor-labs/gln-independent-audit (Kasım Emre Aksoy); issues #118, #137, #155, #186, #107, #167, #181, #4, #140; the gln atlas (#206). Points first raised there are credited where they appear.
+Andrew V. Sutherland's checks (math.mit.edu/~drew/gln); issue #179 (LostInIntrospection); mathadoor-labs/gln-independent-audit (Kasım Emre Aksoy); issues #118, #137, #155, #186, #107, #167, #181, #4, #140; the gln atlas (#206); issue #236 (Impius-Lab); itzikgolo's comments on issue #235. Points first raised there are credited where they appear.
 
-This work was AI-assisted and checked by Anuja Khatri.
+This work was AI-assisted. Anuja Khatri.

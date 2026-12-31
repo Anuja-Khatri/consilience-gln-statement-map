@@ -2,7 +2,7 @@
 
 Commit `9924a353b78b2920c20fdf585ae0e302d6206451`. Challenge.lean sha256 `7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d` (the same file as at `2e2c0bfdd88e`, which the MIT checks use). Mathlib `d13f23b723b8`.
 
-Counts are of declarations defined inside Challenge.lean (Mathlib and Lean core excluded). "Reached by name" follows every repo name a statement mentions, through definition bodies and structure fields, until only Mathlib is left. "Including dot notation" also follows `x.foo` uses that resolve to a repo type already reached. Instances found by type class search are not followed. The per headline lists are in `headline_dependencies.csv`.
+Counts are of declarations defined inside Challenge.lean (Mathlib and Lean core excluded). "Reached by name" follows every repo name a statement mentions, through definition bodies and structure fields. This is a reading of the text and misses some dot notation uses, so treat the counts as approximate. "Including dot notation" also follows `x.foo` uses that resolve to a repo type already reached. Instances found by type class search are not followed. The per headline lists are in `headline_dependencies.csv`.
 
 | No. | alphaXiv title | Lean declaration | Line in Challenge.lean | Restates or includes | Repo definitions named directly | Repo declarations reached by name | Including dot notation uses | Clauses under IsLocalLanglandsData | Mathlib names in the statement |
 |---|---|---|---|---|---|---|---|---|---|
