@@ -23,7 +23,7 @@ This repository maps, for each of the 29 headline theorems, the repository-defin
 
 1. Does `hasse_weil_smooth_proper` cover varieties that are not projective? Yes, through `Proper.GoodReduction` (line 26765, field `automorphic` at line 26688) and `Complete.GoodReduction` (line 26872). Only the clauses `Field.HasseWeilSerre` and `Projector.Result` are restricted to projective varieties.
 2. Where does existence of local Langlands data live? `LocalCorrespondence.IsLocalLanglandsData` guards 15 clauses written directly in 12 theorem statements, and existence is asserted only in `LocalCorrespondence.LLC`, a clause of `words`. Only `galois_to_automorphic` sits entirely under the guard, so it is the one to cite together with `words`.
-3. Do the 55 definitions built on `Classical.epsilon` have a witness where they are used? mathadoor-labs went through all 55 and left four that `Challenge.lean` alone does not settle: `average`, `oneInt`, `frob` and `frame`. The repository proves what is needed for each of them. File and line are in `questions.md`.
+3. Do the 55 definitions built on `Classical.epsilon` have a witness where they are used? mathadoor-labs went through all 55 and left four that `Challenge.lean` alone does not settle: `average`, `oneInt`, `frob` and `frame`. The repository proves what is needed for each of them. File and line are in `questions.md`. The frame that `GalRep.frame` picks is not unique, and the choice does not matter for `shtukas_definition`: [`frame_independence/`](frame_independence/) proves it in Lean at all five places where the frame reaches the statement.
 4. Does `SymplecticTransfer.glMeas` (line 78), which replaces Mathlib's measurable structure on `GL ι A` with `borel`, change anything? No. The two agree over local fields and over the adeles.
 5. Does the arbitrary completion in `Cover.Compl` (line 29052) matter? No. It is unique up to a rank-preserving order isomorphism (itzikgolo, issue #235), and its only headline use (`red_eq`, line 29260) does not see the difference.
 
@@ -40,6 +40,7 @@ The map is a reading of the text. It follows names, so it misses some uses throu
 | `statement_map.csv`, `statement_map.md` | One row per headline: alphaXiv number and title, Lean name and line, what it restates, repo names in the statement, declarations reached, clauses under `IsLocalLanglandsData`, Mathlib names in the statement |
 | `headline_dependencies.csv` | Every (headline, declaration) pair, with kind and line in `Challenge.lean` |
 | `questions.md` | The five questions with line references, and the answer to each |
+| `frame_independence/` | Two Lean files proving that `shtukas_definition` does not depend on which frame `GalRep.frame` picks, with `BUILD.md` (commands, versions, checks, times) and the build log |
 | `local_langlands_guards.csv` | Per headline: clauses under `IsLocalLanglandsData` written in the theorem statement (guards inside definitions, such as `Complete.Result`, are not counted), and whether it reaches `LocalCorrespondence.LLC`, the one place existence is asserted |
 | `choice_definitions.csv` | All 104 statement-layer definitions built with a choice operator (52 `Classical.epsilon`, 49 `choose`, 3 others), with line and the expression |
 | `epsilon_values.csv` | The 52 `Classical.epsilon` definitions alone, with lines |
@@ -55,7 +56,7 @@ The map is a reading of the text. It follows names, so it misses some uses throu
 
 ## Source
 
-constantterm/gln at commit `9924a353b78b2920c20fdf585ae0e302d6206451`; `Challenge.lean` sha256 `7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d` (identical to the file at `2e2c0bfdd88e`, which the MIT checks used). Mathlib at `d13f23b723b8`. The files were read as text; nothing from the repository was built or run. No file from the repository is copied here.
+constantterm/gln at commit `9924a353b78b2920c20fdf585ae0e302d6206451`; `Challenge.lean` sha256 `7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d` (identical to the file at `2e2c0bfdd88e`, which the MIT checks used). Mathlib at `d13f23b723b8`. The statement map comes from reading the files as text. The proofs in `frame_independence/` were compiled against a clone of the repository at the same commit with Lean 4.34.1 (`frame_independence/BUILD.md`). No file from the repository is copied here.
 
 ## Credit
 
